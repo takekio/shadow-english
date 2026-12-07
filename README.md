@@ -1,24 +1,11 @@
-# Shadow English 0.2
+# Shadow English 0.5
+Ver.0.4の録音・評価・教材を維持。AI音声はGitHub Actionsで事前生成したMP3（3話者、14教材）を利用。端末上のAIモデルは不要。音声生成前のZIPにはMP3はありません。
 
-## 更新方法
-ZIPの中身（index.html, app.js, lessons.js, tts-worker.js, sw.js, manifest.json, icons, README.md）を既存リポジトリのルートへ上書きアップロードし Commit changes。Pages設定はそのまま。公開後にページを再読み込み。旧版が残る場合はブラウザを閉じて再度開くかサイトキャッシュを更新。学習記録は旧版と同じ localStorage キーを利用するのでサイトデータを削除しないこと。
+## 更新手順
+1. ZIPを展開し、直下のファイルを既存リポジトリのmainにアップロード（.githubは手順2で登録してもよい）。
+2. GitHubのAdd file > Create new fileで `.github/workflows/shadow-pages.yml` を作成し、同梱の同名ファイルの内容を貼り付けてCommit。既にアップロード済みなら不要。
+3. Settings > Pages > Sourceを GitHub Actions に変更。
+4. Actions > Shadow English MP3 and Pages > Run workflow > main > Run workflow。成功後、既存URLで利用可能。以後教材変更時も手動実行。
+5. AI教材を開き、配信音声確認後に再生。保存リンクは全体MP3。人間音声は従来の外部配信。
 
-## AI教材（14本）
-教材選択 → 声を選択 → AI音声を準備 → 再生。Kokoro 82M (Apache-2.0) の量子化モデルをブラウザでロードし、各文を WAV に変換。初回のモデル取得は通信とメモリを必要とする。通信費は利用者負担。音声合成にAPIキー不要。生成音声はページ内で再利用するが、ページを閉じると破棄される。端末標準音声には自動で戻らない。CDNとモデル配布元にアクセスする。AI音声品質、モデル取得、端末動作は実機未確認。
-- https://github.com/hexgrad/kokoro/blob/main/kokoro.js/README.md
-- https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
-
-## 人間音声（2本）
-VOA Learning Englishの公式MP3へのリンクを利用。冒頭の原文のみ表示。全文は出典ページのConversationから取得し、一文ずつ改行して貼り付ける。文頭時刻を手動記録すると、その時刻で同期・リピート可能。未設定時は全文再生と全体リピート。外部MP3が再生できない場合は公式ページからダウンロードし、音声ファイルを読み込む。外部MP3の再生は未検証。人間音声の正確な時刻データは未収録。
-- https://learningenglish.voanews.com/a/lets-learn-english-lesson-one/3111026.html
-- https://learningenglish.voanews.com/a/lets-learn-english-lesson-2-hello/3113733.html
-- https://learningenglish.voanews.com/p/6861.html
-
-## 確認項目
-AI音声準備と再生、文送り、英文表示切替、速度、反復、VOA再生、録音、日付切替、旧学習記録の保持。録音は端末内の一時データ。PWAはアプリ本体をキャッシュするが外部音源とAIモデルの完全オフライン動作は保証しない。日替わり教材は16日周期。
-
-## Ver.0.3 録音フィードバック
-選択文または登録済み全文を対象に録音し、任意のブラウザ音声認識または手入力で文字起こしを行います。単語単位の編集距離による内容一致度、抜け・相違・追加、録音時間と概算WPMを表示します。自動認識は明示的なチェックが必要で、ブラウザによって外部サービスに音声が送信されることがあります。録音と評価は永続保存しません。発音の音素評価は未実装です。HTTPSで利用してください。
-
-## Ver.0.4
-録音を端末内で解析し、発声時間、途中の無音、推定ピッチ幅、相対音量波形を表示。準備済みAI教材の選択文のみお手本との比較が可能。評価を保存すると最新200件をブラウザ内に保存し、同一英文の内容一致度をグラフ化。録音そのものは永続保存しない。音素精度・アクセント正誤の採点は未実装。ブラウザの録音形式によって解析不可の場合あり。従来の文字起こし機能は引き継ぐ。
+生成にAPIキーは不要。GitHub Actionsの利用制限、モデル配信元への接続、依存ライブラリの動作に依存します。実機・生成・公開は未検証。シャドーイングの連続再生は文間約0.35秒、文同期は生成時の時刻。保存したMP3はファイルアプリ等で再生できるがアプリ内オフライン再生は未対応。Kokoro: https://github.com/hexgrad/kokoro (Apache-2.0)。人間音声の出典・手動同期仕様は従来どおり。
