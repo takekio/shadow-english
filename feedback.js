@@ -8,12 +8,38 @@ refreshTarget();
 function evaluate(){const a=words(target),b=words($('transcript').value);$('wordDiff').replaceChildren();if(!a.length||!b.length){$('score').textContent='英文の文字起こしを入力すると一致度を表示できます。';$('advice').textContent='';return}const r=alignWords(a,b),score=Math.max(0,Math.round(100*(1-r.distance/a.length)));const missing=r.items.filter(x=>x.type==='missing'),changed=r.items.filter(x=>x.type==='replace'),extra=r.items.filter(x=>x.type==='extra');$('score').textContent=`内容一致度 ${score}% ｜ 抜け ${missing.length}語・相違 ${changed.length}語・追加 ${extra.length}語`;for(const x of r.items){const span=document.createElement('span');span.style.cssText='display:inline-block;margin:2px;padding:2px 5px;border-radius:5px;'+(x.type==='ok'?'background:#e0f3ed;color:#126b60':x.type==='extra'?'background:#e9edf1;color:#394c60':'background:#fff0e4;color:#963f16');span.textContent=x.type==='ok'?x.a:x.type==='missing'?x.a+'（抜け）':x.type==='extra'?x.b+'（追加）':x.a+' → '+x.b;$('wordDiff').append(span)}const retry=[...missing,...changed].map(x=>x.a).slice(0,8);$('advice').textContent=`発話速度の目安：${Math.round(b.length*60/Math.max(elapsed,.1))} WPM（録音全体・無音を含む）。`+(retry.length?' 次は '+retry.join(', ')+' を含む文をゆっくり聞き直しましょう。':' 内容が一致しています。次はお手本と録音を聞き比べ、リズムや強弱を確認しましょう。')}
 $('evaluate').onclick=evaluate;
 const android=/Android/i.test(navigator.userAgent);
+let lastBlob=null, asrWorker=null, asrJob=0;
+function cancelASR(){asrJob++;if(asrWorker)asrWorker.terminate();asrWorker=null;$('retryASR').disabled=false;}
+async function transcribeBlob(blob, token){
+ if(!blob||token!==session)return;
+ cancelASR();const job=asrJob;const current=()=>job===asrJob&&token===session;
+ $('retryASR').disabled=true;$('asrStatus').textContent='録音を変換中…';
+ let ctx;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;
+  ctx=new AC();const decoded=await ctx.decodeAudioData(await blob.arrayBuffer());
+  if(decoded.duration>180)throw Error('3分以内の録音でお試しください。');
+  const off=new OfflineAudioContext(1,Math.max(1,Math.ceil(decoded.duration*16000)),16000);
+  const src=off.createBufferSource();src.buffer=decoded;src.connect(off.destination);src.start();
+  const pcm=(await off.startRendering()).getChannelData(0);
+  if(!current())return;
+  let sum=0;for(const v of pcm)sum+=v*v;if(Math.sqrt(sum/pcm.length)<0.0005)throw Error('音声がほとんど検出されません。');
+  const worker=new Worker(URL.createObjectURL(new Blob([`import {pipeline,env} from 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1';
+  env.allowLocalModels=false;env.backends.onnx.wasm.numThreads=1;
+  self.onmessage=async ({data})=>{try{const pipe=await pipeline('automatic-speech-recognition','Xenova/whisper-tiny.en',{device:'wasm',dtype:'q8',progress_callback:p=>{if(p.status==='progress')self.postMessage({progress:p.progress,file:p.file});}});self.postMessage({stage:'recognizing'});const out=await pipe(data,{chunk_length_s:20,stride_length_s:3});self.postMessage({text:out.text});}catch(e){self.postMessage({error:String(e.message||e)})}};`],{type:'text/javascript'})),{type:'module'});
+  asrWorker=worker;$('asrStatus').textContent='初回は英語認識モデルを取得します。Wi-Fi推奨。';
+  await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('認識処理がタイムアウトしました。')),600000);const finish=(fn,val)=>{clearTimeout(timer);fn(val)};worker.onerror=e=>finish(reject,Error(e.message||'認識モデルを起動できません。'));worker.onmessage=({data:d})=>{if(!current())return;if(d.error)finish(reject,Error(d.error));else if(typeof d.text==='string')finish(resolve,d.text);else if(d.stage)$('asrStatus').textContent='録音を文字起こし中…';else if(Number.isFinite(d.progress))$('asrStatus').textContent='モデル取得中 '+Math.round(d.progress)+'%（ファイル単位）';};worker.postMessage(pcm,[pcm.buffer]);}).then(text=>{if(!current())return;if(!text.trim())throw Error('英文を認識できませんでした。');$('transcript').value=text.trim();evaluate();$('asrStatus').textContent='文字起こし・全文評価が完了しました。必要に応じて英文を修正できます。';});
+ }catch(e){if(current())$('asrStatus').textContent='文字起こし失敗：'+e.message+'。再試行または手入力できます。';}
+ finally{if(ctx)try{await ctx.close()}catch{}if(current()){asrWorker?.terminate();asrWorker=null;$('retryASR').disabled=false;}}
+}
+$('retryASR').onclick=()=>transcribeBlob(lastBlob,session);
+
 $('androidNote').hidden=!android;
 function unlock(){recording=false;$('record').disabled=false;$('stopRecord').disabled=true;refreshTarget()}
 function micError(e){return ({NotAllowedError:'マイクの使用が拒否されました。Chromeのサイト設定とAndroidのアプリ権限を確認してください。',NotFoundError:'マイクが見つかりません。',NotReadableError:'マイクを利用できません。他の録音・通話アプリを終了してください。',AbortError:'マイクの起動が中断されました。',SecurityError:'マイクの使用がセキュリティ設定で禁止されています。',NotSupportedError:'このブラウザは録音形式に対応していません。'})[e?.name]||'録音できませんでした：'+(e?.name||'不明なエラー')+' '+(e?.message||'')}
 function makeRecorder(input){for(const mimeType of ['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus']){try{if(MediaRecorder.isTypeSupported?.(mimeType))return new MediaRecorder(input,{mimeType})}catch{}}return new MediaRecorder(input)}
 $('record').onclick=async()=>{
- if(recording)return;stop();const token=++session;try{recognition?.abort()}catch{}recognition=null;target=chosenTarget();if(!target)return;
+ if(recording)return;cancelASR();lastBlob=null;$('asrStatus').textContent='';stop();const token=++session;try{recognition?.abort()}catch{}recognition=null;target=chosenTarget();if(!target)return;
  const meta={lesson:lesson.id,title:lesson.title,url:lesson.kind==='ai'&&ready()?prepared.full:null};
  analysisToken++;acousticResult=null;$('saveAttempt').disabled=true;$('record').disabled=true;recording=true;$('feedback').hidden=true;$('transcript').value='';$('score').textContent='';$('advice').textContent='';$('wordDiff').replaceChildren();$('recorded').pause();$('recorded').hidden=true;$('recStatus').textContent='マイクを準備しています…';
  let input, recorder, parts=[],failed=false,stopTime=0,recognitionError='';
@@ -32,14 +58,12 @@ $('record').onclick=async()=>{
    if(recURL)URL.revokeObjectURL(recURL);recURL=URL.createObjectURL(blob);
    $('recorded').src=recURL;$('recorded').hidden=false;$('feedback').hidden=false;
    $('feedbackStats').textContent=`録音時間 ${elapsed.toFixed(1)}秒 ｜ 評価対象：${target}`;
-   $('recStatus').textContent='録音完了。'+(android?'録音を聞いて英文を入力してください。':recognitionError||'文字起こしを確認してください。');
-   unlock();evaluate();try{analyzeRecording(blob,meta)}catch(e){$('acousticStats').textContent='音声解析を開始できませんでした。'}
+   lastBlob=blob;$('recStatus').textContent='録音完了。';
+   unlock();evaluate();if($('recognize').checked)transcribeBlob(blob,token);try{analyzeRecording(blob,meta)}catch(e){$('acousticStats').textContent='音声解析を開始できませんでした。'}
   };
-  recorder.start(250);began=performance.now();$('stopRecord').disabled=false;$('recStatus').textContent=android?'録音中…（録音優先・自動認識なし）':'録音中…';
+  recorder.start(250);began=performance.now();$('stopRecord').disabled=false;$('recStatus').textContent='録音中…（終了後に文字起こし）';
   $('stopRecord').onclick=()=>{if(recorder.state!=='recording')return;$('stopRecord').disabled=true;stopTime=performance.now();try{recognition?.stop()}catch{}try{recorder.stop()}catch(e){fail(e)}};
-  if(!android&&$('recognize').checked){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){recognitionError='自動認識非対応。英文を入力してください。';$('recStatus').textContent='録音中（自動認識非対応）';return}
-   try{const r=new R();recognition=r;r.lang='en-US';r.continuous=true;r.interimResults=false;r.onresult=e=>{if(token!==session||failed)return;$('transcript').value=Array.from(e.results).filter(x=>x.isFinal).map(x=>x[0].transcript).join(' ');if(!recording)evaluate()};r.onerror=()=>{if(token!==session||failed)return;recognitionError='自動認識に失敗しました。英文を手入力できます。';$('recStatus').textContent=(recording?'録音中。':'録音完了。')+recognitionError};r.start()}catch{recognitionError='自動認識を開始できませんでした。';$('recStatus').textContent='録音中。'+recognitionError}
-  }
+
  }catch(e){fail(e)}
 };
-window.addEventListener('pagehide',()=>{try{recognition?.abort()}catch{}try{if(rec?.state==='recording')rec.stop()}catch{}stream?.getTracks().forEach(t=>t.stop())});
+window.addEventListener('pagehide',()=>{cancelASR();try{recognition?.abort()}catch{}try{if(rec?.state==='recording')rec.stop()}catch{}stream?.getTracks().forEach(t=>t.stop())});
