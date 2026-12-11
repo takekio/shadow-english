@@ -1179,5 +1179,1680 @@
       "Ken",
       "Miki"
     ]
+  },
+  {
+    "id": "anju-s1-01",
+    "title": "S1 EP01 — The Glowing Recipe Book",
+    "topic": "ANJU — The Science of Magic ｜ 光るレシピノート",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 1,
+    "lines": [
+      [
+        "Grandma's recipe book is glowing, but there is no lamp nearby.",
+        "おばあちゃんのレシピノートが光ってる。でも近くにランプはない。"
+      ],
+      [
+        "The light gets brighter whenever I turn this page.",
+        "このページをめくるたびに光が強くなる。"
+      ],
+      [
+        "Welcome to Lumeria! Are you the baker we have been waiting for?",
+        "ルメリアへようこそ！待ち望んでいたお菓子職人さん？"
+      ],
+      [
+        "Where am I? And how can a fox talk?",
+        "ここはどこ？それにどうしてキツネが話せるの？"
+      ],
+      [
+        "Our bakery is in trouble. Even magic cannot fix our recipes.",
+        "工房が大変なんだ。魔法でもレシピを直せない。"
+      ],
+      [
+        "Before we guess the cause, let's write down what actually happens.",
+        "原因を推測する前に、実際に起きることを記録しよう。"
+      ],
+      [
+        "Can we eat the results of your experiments?",
+        "実験の結果は食べられる？"
+      ],
+      [
+        "Only when we know the food is safe. Show me the kitchen first.",
+        "安全だと分かってからね。まず厨房を見せて。"
+      ],
+      [
+        "Look at this bowl. The chocolate has been liquid all morning.",
+        "このボウルを見て。朝からチョコレートが液体のままなんだ。"
+      ]
+    ],
+    "speakers": [
+      "Anju",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo"
+    ],
+    "science": {
+      "title": "観察と科学的思考",
+      "explanation": "観察した事実と推測を区別し、条件を一つずつ変えると原因を調べやすくなる。光るノートと異世界は架空の設定。",
+      "vocabulary": [
+        [
+          "observation",
+          "観察"
+        ],
+        [
+          "hypothesis",
+          "仮説"
+        ],
+        [
+          "evidence",
+          "証拠"
+        ],
+        [
+          "experiment",
+          "実験"
+        ],
+        [
+          "variable",
+          "変数"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-02",
+    "title": "S1 EP02 — The Chocolate That Would Not Set",
+    "topic": "ANJU — The Science of Magic ｜ 固まらないチョコレート",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 2,
+    "lines": [
+      [
+        "The chocolate still looks like soup. What should we do?",
+        "まだスープみたいだ。どうしよう？"
+      ],
+      [
+        "Perhaps a wizard has cursed it.",
+        "魔法使いの呪いかも。"
+      ],
+      [
+        "Let's measure the temperature before blaming a wizard.",
+        "魔法使いのせいにする前に温度を測ろう。"
+      ],
+      [
+        "The warming stone under the bowl is still hot.",
+        "ボウルの下の加熱石がまだ熱いよ。"
+      ],
+      [
+        "That explains why it stays liquid. But cooling alone may not give us a good texture.",
+        "だから液体のままなんだね。でも冷やすだけでは良い食感にならないかも。"
+      ],
+      [
+        "Cocoa butter can form several kinds of crystals.",
+        "カカオバターは何種類もの結晶を作るの。"
+      ],
+      [
+        "Could we build a device that heats and cools it carefully?",
+        "慎重に加熱と冷却ができる装置を作れるかな？"
+      ],
+      [
+        "Yes. Let's compare tempered chocolate with a sample that simply cools.",
+        "うん。テンパリングしたものと単に冷やした試料を比較しよう。"
+      ],
+      [
+        "This one is shiny and snaps cleanly. Your Crystal Master works!",
+        "これはつやがあってパキッと割れる。クリスタルマスターの成功だね！"
+      ],
+      [
+        "Wait. Why is there a strange black mark on the warming stone?",
+        "待って。加熱石に奇妙な黒い印があるよ。"
+      ]
+    ],
+    "speakers": [
+      "Leo",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Leo"
+    ],
+    "science": {
+      "title": "油脂の結晶多形",
+      "explanation": "カカオバターには複数の結晶多形がある。テンパリングで望ましいV型結晶の形成を促す。固まらない原因には室温や配合もあり、温度管理だけとは限らない。",
+      "vocabulary": [
+        [
+          "crystal",
+          "結晶"
+        ],
+        [
+          "cocoa butter",
+          "カカオバター"
+        ],
+        [
+          "tempering",
+          "テンパリング"
+        ],
+        [
+          "temperature",
+          "温度"
+        ],
+        [
+          "solidify",
+          "固まる"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-03",
+    "title": "S1 EP03 — The Cake That Never Rose",
+    "topic": "ANJU — The Science of Magic ｜ 膨らまないケーキ",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 3,
+    "lines": [
+      [
+        "The festival cake is as flat as a plate.",
+        "祭りのケーキがお皿みたいに平らだ。"
+      ],
+      [
+        "Did the batter contain air before it went into the oven?",
+        "オーブンに入れる前、生地に空気は含まれていた？"
+      ],
+      [
+        "I stirred it for a long time after adding the flour.",
+        "粉を入れてから長い間混ぜたよ。"
+      ],
+      [
+        "That may have broken some bubbles. Let's test two batches.",
+        "気泡が壊れたかも。二つの生地で試そう。"
+      ],
+      [
+        "I'll count the bubbles with my glowing eyes.",
+        "光る目で気泡を数えるね。"
+      ],
+      [
+        "As the batter heats up, gas expands and the cake rises.",
+        "生地が温まると気体が膨張してケーキが膨らむの。"
+      ],
+      [
+        "So the structure must become firm before the bubbles escape.",
+        "気泡が逃げる前に構造が固まる必要があるんだね。"
+      ],
+      [
+        "Our gently mixed batch is taller. Let's check the result again.",
+        "優しく混ぜた方が高いね。もう一度確認しよう。"
+      ],
+      [
+        "The festival is saved, and I volunteer to taste the cake!",
+        "祭りは救われたね。味見係は任せて！"
+      ]
+    ],
+    "speakers": [
+      "Leo",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "気体の膨張・起泡性",
+      "explanation": "ケーキは取り込んだ空気や発生する二酸化炭素、水蒸気の膨張で膨らみ、加熱によるタンパク質やデンプンの構造形成で形が保たれる。",
+      "vocabulary": [
+        [
+          "bubble",
+          "気泡"
+        ],
+        [
+          "expand",
+          "膨張する"
+        ],
+        [
+          "batter",
+          "生地"
+        ],
+        [
+          "carbon dioxide",
+          "二酸化炭素"
+        ],
+        [
+          "structure",
+          "構造"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-04",
+    "title": "S1 EP04 — The Invisible Sugar",
+    "topic": "ANJU — The Science of Magic ｜ 消えた砂糖",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 4,
+    "lines": [
+      [
+        "I put sugar in the water, and it vanished!",
+        "水に砂糖を入れたら消えちゃった！"
+      ],
+      [
+        "It dissolved. That doesn't mean it disappeared.",
+        "溶けたの。なくなったわけじゃないよ。"
+      ],
+      [
+        "How can we prove that without tasting it?",
+        "味見せずにどう証明する？"
+      ],
+      [
+        "Let's weigh the cup before and after adding the sugar.",
+        "砂糖を入れる前と後でカップを量ろう。"
+      ],
+      [
+        "The mass increased by exactly the amount of sugar.",
+        "砂糖の量だけ質量が増えたよ。"
+      ],
+      [
+        "Now compare how much sugar dissolves in warm and cool water.",
+        "次は温かい水と冷たい水に溶ける砂糖の量を比較しよう。"
+      ],
+      [
+        "The warm water can dissolve more sugar.",
+        "温かい水にはもっと砂糖が溶けるね。"
+      ],
+      [
+        "We can use that information to make a consistent syrup.",
+        "その情報を使えば一定の濃さのシロップを作れるよ。"
+      ],
+      [
+        "Then the missing sugar was never stolen at all!",
+        "じゃあ消えた砂糖は盗まれたんじゃなかったんだ！"
+      ]
+    ],
+    "speakers": [
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "溶解・溶解度",
+      "explanation": "砂糖が水に溶けても質量は失われない。一般にショ糖の水への溶解度は温度が高いほど大きい。溶解速度と溶解度は異なる。",
+      "vocabulary": [
+        [
+          "dissolve",
+          "溶ける"
+        ],
+        [
+          "solubility",
+          "溶解度"
+        ],
+        [
+          "solution",
+          "溶液"
+        ],
+        [
+          "mass",
+          "質量"
+        ],
+        [
+          "saturated",
+          "飽和した"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-05",
+    "title": "S1 EP05 — The Cookie That Turned Black",
+    "topic": "ANJU — The Science of Magic ｜ 黒くなるクッキー",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 5,
+    "lines": [
+      [
+        "My magic cookies turned black in less than five minutes.",
+        "私の魔法クッキーが5分もしないうちに真っ黒になったの。"
+      ],
+      [
+        "Were all parts of the oven equally hot?",
+        "オーブンのどこも同じ温度だった？"
+      ],
+      [
+        "The sensor near the top is much hotter than the others.",
+        "上のセンサーだけずっと高温だ。"
+      ],
+      [
+        "Browning can create wonderful flavors, but too much heat burns food.",
+        "褐変は良い香りを作るけど、熱が強すぎると焦げるの。"
+      ],
+      [
+        "Is that the same as melting sugar?",
+        "砂糖を溶かすのと同じ？"
+      ],
+      [
+        "Not exactly. The Maillard reaction involves sugars and amino compounds.",
+        "違うよ。メイラード反応には糖とアミノ化合物が関わるの。"
+      ],
+      [
+        "I'll adjust the heating elements and map the oven temperature.",
+        "ヒーターを調整して温度分布を測るよ。"
+      ],
+      [
+        "These cookies are golden instead of black. I owe you an apology.",
+        "今度は黒じゃなく黄金色。謝らなくちゃね。"
+      ],
+      [
+        "Keep the failed sample in the log, not on a customer's plate.",
+        "失敗した試料は記録に残して、お客さんには出さないでね。"
+      ]
+    ],
+    "speakers": [
+      "Chloe",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Chloe",
+      "Anju",
+      "Leo",
+      "Chloe",
+      "Anju"
+    ],
+    "science": {
+      "title": "メイラード反応・熱分解",
+      "explanation": "メイラード反応は還元糖とアミノ化合物の反応。カラメル化は糖の加熱変化であり、過度の加熱による焦げとは区別する。",
+      "vocabulary": [
+        [
+          "browning",
+          "褐変"
+        ],
+        [
+          "reducing sugar",
+          "還元糖"
+        ],
+        [
+          "amino acid",
+          "アミノ酸"
+        ],
+        [
+          "heat",
+          "熱"
+        ],
+        [
+          "burn",
+          "焦げる"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-06",
+    "title": "S1 EP06 — The Broken Cream",
+    "topic": "ANJU — The Science of Magic ｜ 分離したクリーム",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 6,
+    "lines": [
+      [
+        "The filling has split into oil and water.",
+        "フィリングが油と水に分かれたよ。"
+      ],
+      [
+        "Can I glue the two liquids together with magic?",
+        "魔法で二つをくっつけられる？"
+      ],
+      [
+        "We need an emulsion, not glue.",
+        "接着剤じゃなくて乳化が必要だよ。"
+      ],
+      [
+        "But I mixed it as fast as I could.",
+        "できるだけ速く混ぜたのに。"
+      ],
+      [
+        "Mixing creates droplets. An emulsifier can help keep them apart.",
+        "混ぜると液滴ができる。乳化剤は液滴が合わさるのを防ぐ助けになるの。"
+      ],
+      [
+        "Let's compare samples with and without an emulsifier.",
+        "乳化剤ありとなしで比較しよう。"
+      ],
+      [
+        "Use the same temperature and mixing time for both.",
+        "両方とも温度と混合時間を同じにしてね。"
+      ],
+      [
+        "The second sample stayed smooth much longer.",
+        "二つ目の試料はずっと長くなめらかだった。"
+      ],
+      [
+        "A tiny difference at the surface makes a big difference in the bowl!",
+        "表面の小さな違いがボウルの中の大きな違いになるんだね！"
+      ]
+    ],
+    "speakers": [
+      "Leo",
+      "Lumi",
+      "Anju",
+      "Chloe",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Chloe",
+      "Lumi"
+    ],
+    "science": {
+      "title": "乳化・界面張力",
+      "explanation": "油と水は通常分離する。乳化剤は界面に吸着し、乳化の形成や安定化を助ける。配合、混合順序、温度も影響する。",
+      "vocabulary": [
+        [
+          "emulsion",
+          "乳化液"
+        ],
+        [
+          "oil",
+          "油"
+        ],
+        [
+          "interface",
+          "界面"
+        ],
+        [
+          "emulsifier",
+          "乳化剤"
+        ],
+        [
+          "separate",
+          "分離する"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-07",
+    "title": "S1 EP07 — The Endless Dough",
+    "topic": "ANJU — The Science of Magic ｜ 膨らみ続ける生地",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 7,
+    "lines": [
+      [
+        "The dough is climbing out of the bowl!",
+        "生地がボウルからあふれてる！"
+      ],
+      [
+        "The baker added a second spoonful of yeast by mistake.",
+        "パン職人が間違って酵母をもう一杯入れたんだ。"
+      ],
+      [
+        "And this room is unusually warm. Both could speed up fermentation.",
+        "しかも部屋が異常に暖かい。どちらも発酵を速める可能性があるね。"
+      ],
+      [
+        "What is the yeast doing inside the dough?",
+        "酵母は生地の中で何をしてるの？"
+      ],
+      [
+        "It uses sugars and produces carbon dioxide, which makes bubbles.",
+        "糖を利用して二酸化炭素を作り、気泡ができるの。"
+      ],
+      [
+        "Let's test the yeast amount and temperature separately.",
+        "酵母量と温度を別々に試そう。"
+      ],
+      [
+        "Mark the starting height on each container.",
+        "それぞれの容器に最初の高さの印をつけて。"
+      ],
+      [
+        "Now we can build a proofing chamber with a temperature sensor.",
+        "温度センサー付きの発酵室を作れるね。"
+      ],
+      [
+        "Good. I was worried the dough would take over the whole town.",
+        "よかった。生地が町全体を占領するかと思ったよ。"
+      ]
+    ],
+    "speakers": [
+      "Lumi",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Leo",
+      "Lumi"
+    ],
+    "science": {
+      "title": "酵母・発酵",
+      "explanation": "酵母は糖を代謝して二酸化炭素などを生じる。発酵速度は温度、糖濃度、酵母量などに依存し、無限に続くことはない。",
+      "vocabulary": [
+        [
+          "yeast",
+          "酵母"
+        ],
+        [
+          "fermentation",
+          "発酵"
+        ],
+        [
+          "gas",
+          "気体"
+        ],
+        [
+          "nutrient",
+          "栄養源"
+        ],
+        [
+          "control",
+          "制御"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-08",
+    "title": "S1 EP08 — The Fruit Without a Scent",
+    "topic": "ANJU — The Science of Magic ｜ 香りを失った果実",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 8,
+    "lines": [
+      [
+        "These moonberries used to smell wonderful. Now they smell of nothing.",
+        "月のベリーは昔すばらしい香りだったのに、今は何も香らない。"
+      ],
+      [
+        "How were they stored after harvest?",
+        "収穫後はどう保存されたの？"
+      ],
+      [
+        "They sat beside a hot ventilation pipe all night.",
+        "一晩中、熱い換気管のそばに置かれていた。"
+      ],
+      [
+        "Some aroma compounds can escape into the air more quickly when heated.",
+        "香気成分の中には加熱すると空気中に逃げやすくなるものがあるの。"
+      ],
+      [
+        "Can your machine catch the smell?",
+        "機械で香りを捕まえられる？"
+      ],
+      [
+        "We can try a gentle collection system, but first compare storage conditions.",
+        "穏やかな回収装置を試せるけど、まず保存条件を比較しよう。"
+      ],
+      [
+        "The cool, covered sample kept more of its scent.",
+        "冷やして覆った試料の方が香りが残った。"
+      ],
+      [
+        "Your Aroma Collector could help our farmers.",
+        "アロマコレクターは農家の助けになりそうね。"
+      ],
+      [
+        "But who changed the ventilation system in the first place?",
+        "でもそもそも誰が換気装置を変えたんだろう？"
+      ]
+    ],
+    "speakers": [
+      "Iris",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Iris",
+      "Anju"
+    ],
+    "science": {
+      "title": "揮発性成分・香気",
+      "explanation": "香気成分は揮発性を持ち、加熱や保存で失われたり酸化したりする。香気の感じ方は温度や食品の組成にも左右される。",
+      "vocabulary": [
+        [
+          "aroma",
+          "香り"
+        ],
+        [
+          "volatile",
+          "揮発性の"
+        ],
+        [
+          "evaporate",
+          "蒸発する"
+        ],
+        [
+          "oxidation",
+          "酸化"
+        ],
+        [
+          "retain",
+          "保持する"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-09",
+    "title": "S1 EP09 — The Frozen Flame",
+    "topic": "ANJU — The Science of Magic ｜ 凍りつく炎",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 9,
+    "lines": [
+      [
+        "The oven flame looks blue, but the tray is freezing.",
+        "オーブンの炎は青いのにトレーが凍ってる。"
+      ],
+      [
+        "That's frost magic! It looks like fire, but it steals heat.",
+        "霜の魔法だ！火に見えるけど熱を奪うんだ。"
+      ],
+      [
+        "Then we need to measure temperature, not judge by color.",
+        "それなら色で判断せず温度を測ろう。"
+      ],
+      [
+        "The metal tray is losing heat to the cold crystal underneath.",
+        "金属トレーの熱が下の冷たい結晶へ逃げている。"
+      ],
+      [
+        "Heat moves from warmer objects to colder ones.",
+        "熱は温かい物体から冷たい物体へ移動するの。"
+      ],
+      [
+        "And melting ice takes in energy, right?",
+        "氷が融けるときもエネルギーを吸収するんだよね？"
+      ],
+      [
+        "Exactly. Let's isolate the cold crystal from the oven.",
+        "その通り。冷たい結晶をオーブンから隔離しよう。"
+      ],
+      [
+        "The insulated chamber is holding its temperature now.",
+        "断熱した部屋は温度を維持できているよ。"
+      ],
+      [
+        "That crystal has the same black mark as the warming stone.",
+        "その結晶、加熱石と同じ黒い印がある。"
+      ]
+    ],
+    "speakers": [
+      "Leo",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju"
+    ],
+    "science": {
+      "title": "熱移動・相変化",
+      "explanation": "熱は温度差により移動する。氷が融解するときは潜熱を吸収する。凍りつく炎は架空の魔法現象で、実際の炎が凍るという意味ではない。",
+      "vocabulary": [
+        [
+          "heat transfer",
+          "熱移動"
+        ],
+        [
+          "melt",
+          "融ける"
+        ],
+        [
+          "freeze",
+          "凍る"
+        ],
+        [
+          "latent heat",
+          "潜熱"
+        ],
+        [
+          "insulation",
+          "断熱"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-10",
+    "title": "S1 EP10 — The Crystal Candy",
+    "topic": "ANJU — The Science of Magic ｜ 謎の砂糖結晶",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 10,
+    "lines": [
+      [
+        "My clear candy is full of cloudy crystals.",
+        "透明なキャンディーが白い結晶だらけよ。"
+      ],
+      [
+        "Did you stir the syrup while it was cooling?",
+        "シロップが冷える間に混ぜた？"
+      ],
+      [
+        "Yes, because I thought that would keep it smooth.",
+        "ええ、なめらかになると思って。"
+      ],
+      [
+        "A concentrated solution can become supersaturated as it cools.",
+        "濃い溶液は冷えると過飽和になることがあるの。"
+      ],
+      [
+        "So a tiny crystal can give other crystals a place to grow?",
+        "小さな結晶が他の結晶の成長の起点になるんだね？"
+      ],
+      [
+        "Right. Let's compare a seeded sample and an undisturbed sample.",
+        "そう。種結晶を入れたものと動かさないものを比較しよう。"
+      ],
+      [
+        "The seeded sample has crystals growing along the string.",
+        "種結晶の方は糸に沿って結晶が成長してるよ。"
+      ],
+      [
+        "I could use that effect to make decorative crystal candy.",
+        "その効果で飾り用の結晶キャンディーが作れそう。"
+      ],
+      [
+        "A failure becomes an invention when we understand it.",
+        "仕組みが分かれば失敗が発明になるね。"
+      ]
+    ],
+    "speakers": [
+      "Chloe",
+      "Anju",
+      "Chloe",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Chloe",
+      "Anju"
+    ],
+    "science": {
+      "title": "過飽和・結晶化",
+      "explanation": "高温で作った濃いショ糖溶液を冷却すると過飽和になることがある。種結晶や撹拌、冷却速度が結晶の形成に影響する。",
+      "vocabulary": [
+        [
+          "supersaturated",
+          "過飽和の"
+        ],
+        [
+          "seed crystal",
+          "種結晶"
+        ],
+        [
+          "cooling",
+          "冷却"
+        ],
+        [
+          "nucleation",
+          "核生成"
+        ],
+        [
+          "texture",
+          "食感"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-11",
+    "title": "S1 EP11 — The Sour Curse",
+    "topic": "ANJU — The Science of Magic ｜ 酸っぱくなる呪い",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 11,
+    "lines": [
+      [
+        "The lemon filling is much more sour than yesterday.",
+        "レモンのフィリングが昨日よりずっと酸っぱいよ。"
+      ],
+      [
+        "Don't taste any more until we know why.",
+        "原因が分かるまでこれ以上味見しないで。"
+      ],
+      [
+        "The recipe scale was set to the wrong unit.",
+        "レシピのはかりが違う単位になっていた。"
+      ],
+      [
+        "Let's make fresh samples and compare their pH.",
+        "新しい試料を作ってpHを比較しよう。"
+      ],
+      [
+        "Does a lower pH always mean the same sour taste?",
+        "pHが低いといつも同じ酸味になるの？"
+      ],
+      [
+        "No. The type and amount of acid also affect taste.",
+        "違うよ。酸の種類や量も味に影響するの。"
+      ],
+      [
+        "The baking soda reacts with this acid and releases bubbles.",
+        "重曹がこの酸と反応して気泡を出してる。"
+      ],
+      [
+        "That's carbon dioxide. We can use the reaction in baking.",
+        "二酸化炭素ね。この反応は焼き菓子に利用できるよ。"
+      ],
+      [
+        "And the old filling goes into the waste bin, not my mouth.",
+        "古いフィリングは僕の口じゃなくて廃棄箱だね。"
+      ]
+    ],
+    "speakers": [
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Iris",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "pH・酸塩基反応",
+      "explanation": "pHは水素イオン活量の指標。酸と炭酸水素塩の反応で二酸化炭素が生じる。pHだけで食品の安全性や酸味の強さを完全には判断できない。",
+      "vocabulary": [
+        [
+          "acid",
+          "酸"
+        ],
+        [
+          "base",
+          "塩基"
+        ],
+        [
+          "pH",
+          "水素イオン指数"
+        ],
+        [
+          "neutralize",
+          "中和する"
+        ],
+        [
+          "indicator",
+          "指示薬"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-12",
+    "title": "S1 EP12 — The Color-Changing Cake",
+    "topic": "ANJU — The Science of Magic ｜ 色が変わるケーキ",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 12,
+    "lines": [
+      [
+        "My purple icing turned pink the moment I added lemon juice.",
+        "レモン汁を加えた途端、紫のアイシングがピンクになった。"
+      ],
+      [
+        "That berry contains a pigment called anthocyanin.",
+        "そのベリーにはアントシアニンという色素が含まれているの。"
+      ],
+      [
+        "Does the acid change the pigment itself?",
+        "酸が色素そのものを変えるの？"
+      ],
+      [
+        "It changes the balance of molecular forms, so the color can change.",
+        "分子の形の割合が変わるから色も変わることがあるの。"
+      ],
+      [
+        "Let's make a rainbow of test cups!",
+        "試験カップで虹を作ろう！"
+      ],
+      [
+        "Use food-safe ingredients and record the pH of each cup.",
+        "食品に使える材料で、各カップのpHを記録してね。"
+      ],
+      [
+        "Now I can design icing that changes color at the table.",
+        "これなら食卓で色が変わるアイシングを作れるわ。"
+      ],
+      [
+        "A colorful demonstration is not a precise safety test, remember.",
+        "色鮮やかな実演は正確な安全性試験ではないことを忘れずに。"
+      ],
+      [
+        "Of course. Our customers deserve both wonder and safety.",
+        "もちろん。お客さんには驚きと安全の両方を届けたいもの。"
+      ]
+    ],
+    "speakers": [
+      "Chloe",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Chloe",
+      "Iris",
+      "Anju"
+    ],
+    "science": {
+      "title": "アントシアニン・pH",
+      "explanation": "アントシアニンはpHによって分子構造や色が変わる。色は色素の種類、温度、金属イオンなどにも影響される。",
+      "vocabulary": [
+        [
+          "pigment",
+          "色素"
+        ],
+        [
+          "anthocyanin",
+          "アントシアニン"
+        ],
+        [
+          "acidic",
+          "酸性の"
+        ],
+        [
+          "alkaline",
+          "アルカリ性の"
+        ],
+        [
+          "color change",
+          "色変化"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-13",
+    "title": "S1 EP13 — The Impossible Meringue",
+    "topic": "ANJU — The Science of Magic ｜ 泡立たないメレンゲ",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 13,
+    "lines": [
+      [
+        "I've been whisking these egg whites, but they won't hold a peak.",
+        "卵白を泡立て続けているのに角が立たない。"
+      ],
+      [
+        "Was the bowl completely clean?",
+        "ボウルは完全にきれいだった？"
+      ],
+      [
+        "I used it for butter earlier. There might be some left.",
+        "さっきバターに使ったから少し残っているかも。"
+      ],
+      [
+        "Fat can interfere with the protein film around air bubbles.",
+        "油脂は気泡の周りのタンパク質の膜を妨げることがあるの。"
+      ],
+      [
+        "So the bubbles need a protective coat?",
+        "気泡には守ってくれる服が必要なんだね？"
+      ],
+      [
+        "That's a useful way to imagine it. Let's compare clean and oily bowls.",
+        "いい例えだね。清潔なボウルと油のついたボウルを比較しよう。"
+      ],
+      [
+        "The clean bowl gives us a much more stable foam.",
+        "清潔なボウルではずっと安定した泡ができた。"
+      ],
+      [
+        "I'll add a cleaning check to our preparation routine.",
+        "準備手順に洗浄確認を加えるわ。"
+      ],
+      [
+        "Sometimes the best invention is a better procedure.",
+        "最高の発明が、より良い手順であることもあるね。"
+      ]
+    ],
+    "speakers": [
+      "Leo",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Chloe",
+      "Anju"
+    ],
+    "science": {
+      "title": "タンパク質・泡沫",
+      "explanation": "卵白タンパク質は気液界面に吸着して泡を安定化する。油脂や卵黄の混入は泡立ちを妨げることがある。",
+      "vocabulary": [
+        [
+          "protein",
+          "タンパク質"
+        ],
+        [
+          "foam",
+          "泡沫"
+        ],
+        [
+          "egg white",
+          "卵白"
+        ],
+        [
+          "whisk",
+          "泡立てる"
+        ],
+        [
+          "stability",
+          "安定性"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-14",
+    "title": "S1 EP14 — The Cookie That Became Soft",
+    "topic": "ANJU — The Science of Magic ｜ しけったクッキー",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 14,
+    "lines": [
+      [
+        "Yesterday's crunchy cookies are soft today.",
+        "昨日のサクサクしたクッキーが今日は柔らかい。"
+      ],
+      [
+        "Were they left in the open air?",
+        "空気にさらしたままだった？"
+      ],
+      [
+        "Yes. The humidity rose during the night.",
+        "うん。夜の間に湿度が上がったよ。"
+      ],
+      [
+        "Cookies can absorb moisture from humid air and lose their crisp texture.",
+        "クッキーは湿った空気から水分を吸ってサクサク感を失うの。"
+      ],
+      [
+        "How will you compare the packaging materials?",
+        "包装材料をどう比較する？"
+      ],
+      [
+        "We'll weigh identical cookies before and after storage and measure water activity.",
+        "同じクッキーを保存前後で量り、水分活性も測るよ。"
+      ],
+      [
+        "The sealed moisture barrier kept them much drier.",
+        "密封した防湿包装の方がずっと乾いたままだ。"
+      ],
+      [
+        "Then our little golden box needs a better inner wrapper.",
+        "じゃあ金色の箱にはもっと良い内袋が必要だね。"
+      ],
+      [
+        "Exactly. Beautiful packaging must also protect the product.",
+        "その通り。美しい包装は商品を守る必要もあるね。"
+      ]
+    ],
+    "speakers": [
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Iris",
+      "Anju",
+      "Leo",
+      "Lumi",
+      "Anju"
+    ],
+    "science": {
+      "title": "水分活性・吸湿",
+      "explanation": "水分活性は食品中の水の利用可能性を示す指標。湿った空気から水を吸収するとクッキーの食感が変わる。防湿包装は吸湿を抑える。",
+      "vocabulary": [
+        [
+          "humidity",
+          "湿度"
+        ],
+        [
+          "moisture",
+          "水分"
+        ],
+        [
+          "water activity",
+          "水分活性"
+        ],
+        [
+          "absorb",
+          "吸収する"
+        ],
+        [
+          "packaging",
+          "包装"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-15",
+    "title": "S1 EP15 — The Vanishing Flavor",
+    "topic": "ANJU — The Science of Magic ｜ 消える風味",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 15,
+    "lines": [
+      [
+        "The fruit jelly tastes sweet, but its flavor seems to be missing.",
+        "フルーツゼリーは甘いのに風味がない気がする。"
+      ],
+      [
+        "Can you smell the fruit before tasting it?",
+        "食べる前に果物の香りがする？"
+      ],
+      [
+        "Barely. The fruit was boiled for a long time.",
+        "ほとんどしない。長時間煮たのよ。"
+      ],
+      [
+        "Flavor is more than sweetness. Smell plays a major role too.",
+        "風味は甘さだけじゃない。嗅覚も大きな役割を持つの。"
+      ],
+      [
+        "Is that why food seems different when my nose is blocked?",
+        "鼻が詰まると食べ物が違って感じるのはそのせい？"
+      ],
+      [
+        "Yes. Aroma can travel from the mouth to the nose while we chew.",
+        "うん。かんでいる間に香りが口から鼻に移動するの。"
+      ],
+      [
+        "Let's compare a gently heated sample with the original recipe.",
+        "穏やかに加熱した試料と元のレシピを比較しよう。"
+      ],
+      [
+        "The new sample has a brighter fruit aroma.",
+        "新しい試料の方が果物の香りが鮮やかね。"
+      ],
+      [
+        "We still need to validate a safe process before selling it.",
+        "販売する前には安全な工程か検証しなくちゃね。"
+      ]
+    ],
+    "speakers": [
+      "Chloe",
+      "Anju",
+      "Chloe",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Chloe",
+      "Anju"
+    ],
+    "science": {
+      "title": "味覚・嗅覚",
+      "explanation": "風味は味覚、嗅覚、口腔内の触覚などの統合。咀嚼中の香気は口から鼻へ移動する経路でも感じられる。",
+      "vocabulary": [
+        [
+          "flavor",
+          "風味"
+        ],
+        [
+          "taste",
+          "味覚"
+        ],
+        [
+          "smell",
+          "嗅覚"
+        ],
+        [
+          "retronasal",
+          "口から鼻へ抜ける"
+        ],
+        [
+          "texture",
+          "食感"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-16",
+    "title": "S1 EP16 — The Sweetest Illusion",
+    "topic": "ANJU — The Science of Magic ｜ 甘味の幻",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 16,
+    "lines": [
+      [
+        "This drink tastes sweeter, but you added no extra sugar!",
+        "この飲み物は甘く感じるけど砂糖を増やしてないよ！"
+      ],
+      [
+        "I added a little vanilla aroma. It may change perceived sweetness.",
+        "バニラの香りを少し加えたの。感じる甘さが変わるかも。"
+      ],
+      [
+        "Did the sugar concentration actually change?",
+        "糖の濃度は実際に変わったの？"
+      ],
+      [
+        "No. Both drinks have the same sugar concentration.",
+        "ううん。両方とも糖濃度は同じ。"
+      ],
+      [
+        "How can we test that without telling people which is which?",
+        "どちらか知らせずにどう試験する？"
+      ],
+      [
+        "Give each sample a random code and vary the serving order.",
+        "試料に無作為な番号をつけ、提供順を変えよう。"
+      ],
+      [
+        "Some tasters rated vanilla higher, but not everyone did.",
+        "バニラの方を甘いと評価した人もいたけど全員ではないわ。"
+      ],
+      [
+        "Then we should report the variation, not promise a universal effect.",
+        "じゃあ全員に効果があると約束せず、ばらつきを報告しよう。"
+      ],
+      [
+        "Even magic sweetness needs evidence!",
+        "魔法の甘さにも証拠が必要なんだね！"
+      ]
+    ],
+    "speakers": [
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Iris",
+      "Anju",
+      "Chloe",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "味覚修飾・感覚相互作用",
+      "explanation": "香りや温度、他の味との組み合わせは甘味の知覚に影響し得る。効果は食品や個人で異なり、糖量そのものが変化するわけではない。",
+      "vocabulary": [
+        [
+          "sweetness",
+          "甘味"
+        ],
+        [
+          "perception",
+          "知覚"
+        ],
+        [
+          "vanilla",
+          "バニラ"
+        ],
+        [
+          "sensory test",
+          "官能評価"
+        ],
+        [
+          "blind test",
+          "盲検試験"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-17",
+    "title": "S1 EP17 — The Perfect Oven",
+    "topic": "ANJU — The Science of Magic ｜ 完璧なオーブン",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 17,
+    "lines": [
+      [
+        "One side of the tray burns while the other side stays pale.",
+        "天板の片側は焦げて、反対側は白いままだ。"
+      ],
+      [
+        "Let's map the temperature at several points in the oven.",
+        "庫内の何か所かで温度を測って分布を調べよう。"
+      ],
+      [
+        "Heat reaches food in more than one way.",
+        "熱は一つだけではなく複数の経路で食品に届くわ。"
+      ],
+      [
+        "The tray transfers heat by conduction, moving air by convection, and hot surfaces by radiation.",
+        "天板は伝導、動く空気は対流、熱い表面は放射で熱を伝えるの。"
+      ],
+      [
+        "I'll add sensors and adjust the fan and heating elements.",
+        "センサーを付けてファンとヒーターを調整するよ。"
+      ],
+      [
+        "We should test identical cookies in different positions.",
+        "同じクッキーを違う位置で焼いて試しましょう。"
+      ],
+      [
+        "The results are more even now. Record the settings for next time.",
+        "今度は均一に近づいたね。次のために設定を記録しよう。"
+      ],
+      [
+        "The Thermo Oven is almost as clever as I am.",
+        "サーモオーブンは僕と同じくらい賢いね。"
+      ],
+      [
+        "Almost? You still tried to put a metal spoon in the fan.",
+        "同じくらい？君はファンに金属のスプーンを入れようとしたじゃないか。"
+      ]
+    ],
+    "speakers": [
+      "Leo",
+      "Anju",
+      "Iris",
+      "Anju",
+      "Leo",
+      "Chloe",
+      "Anju",
+      "Lumi",
+      "Leo"
+    ],
+    "science": {
+      "title": "伝導・対流・放射",
+      "explanation": "加熱には熱伝導、対流、放射が関与する。庫内温度分布や風速、天板の材質によって焼き上がりが変わる。",
+      "vocabulary": [
+        [
+          "conduction",
+          "熱伝導"
+        ],
+        [
+          "convection",
+          "対流"
+        ],
+        [
+          "radiation",
+          "放射"
+        ],
+        [
+          "sensor",
+          "センサー"
+        ],
+        [
+          "feedback control",
+          "フィードバック制御"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-18",
+    "title": "S1 EP18 — The Golden Emulsion",
+    "topic": "ANJU — The Science of Magic ｜ 黄金の乳化液",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 18,
+    "lines": [
+      [
+        "The golden sauce separates before customers can finish dessert.",
+        "黄金のソースがお客さんがデザートを食べ終える前に分離するの。"
+      ],
+      [
+        "We need to examine the size of the oil droplets.",
+        "油滴の大きさを調べる必要があるね。"
+      ],
+      [
+        "The microscope shows large droplets in this batch.",
+        "顕微鏡で見るとこの試料には大きな液滴がある。"
+      ],
+      [
+        "Smaller droplets often rise more slowly, but size isn't the only factor.",
+        "小さな液滴は浮上しにくいことが多いけど、大きさだけが要因じゃない。"
+      ],
+      [
+        "What about the emulsifier and the viscosity of the water phase?",
+        "乳化剤や水相の粘度はどうかしら？"
+      ],
+      [
+        "Keep those constant while testing the mixing conditions.",
+        "混合条件を試す間はそれらを一定にしよう。"
+      ],
+      [
+        "Our Golden Mixer produces much finer droplets.",
+        "ゴールデンミキサーはずっと細かい油滴を作れるよ。"
+      ],
+      [
+        "Does that automatically make it taste better?",
+        "それだけで必ずおいしくなるの？"
+      ],
+      [
+        "Not necessarily. We need a separate sensory test to find out.",
+        "必ずしもそうじゃない。別に官能評価をして確かめる必要があるね。"
+      ],
+      [
+        "I'll help with the tasting, as long as the samples are safe!",
+        "安全な試料なら味見を手伝うよ！"
+      ]
+    ],
+    "speakers": [
+      "Chloe",
+      "Anju",
+      "Leo",
+      "Anju",
+      "Iris",
+      "Anju",
+      "Leo",
+      "Chloe",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "乳化粒子径・乳化安定性",
+      "explanation": "一般に小さな油滴は重力によるクリーミングを抑えやすいが、乳化安定性は界面、凝集、粘度などにも依存する。粒径の違いが嗜好に与える影響は実験で検証する必要がある。",
+      "vocabulary": [
+        [
+          "droplet",
+          "液滴"
+        ],
+        [
+          "particle size",
+          "粒子径"
+        ],
+        [
+          "homogenize",
+          "均質化する"
+        ],
+        [
+          "creaming",
+          "クリーミング"
+        ],
+        [
+          "viscosity",
+          "粘度"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-19",
+    "title": "S1 EP19 — The Midnight Experiment",
+    "topic": "ANJU — The Science of Magic ｜ 真夜中の実験",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 19,
+    "lines": [
+      [
+        "The black mark belongs to an old research laboratory.",
+        "黒い印は古い研究所のものよ。"
+      ],
+      [
+        "All the damaged devices carry it. Is someone causing these failures?",
+        "壊れた装置には全部ついている。誰かが故障させているのかな？"
+      ],
+      [
+        "A pattern is a clue, not proof of a cause.",
+        "規則性は手がかりだけど、原因の証明ではないよ。"
+      ],
+      [
+        "Then let's test the marked crystals against normal ones.",
+        "じゃあ印のある結晶と普通の結晶を比較しよう。"
+      ],
+      [
+        "We need a control group, repeated measurements, and the same conditions.",
+        "対照区、繰り返し測定、同じ条件が必要ね。"
+      ],
+      [
+        "The marked crystals produce irregular temperature changes in our test chamber.",
+        "印のある結晶は試験室で不規則な温度変化を起こしている。"
+      ],
+      [
+        "I recognize that energy signature. It may come from the northern forest.",
+        "そのエネルギーの特徴に見覚えがある。北の森から来たのかもしれない。"
+      ],
+      [
+        "We'll keep the devices isolated and share our findings with the town.",
+        "装置を隔離して、結果を町の人たちに知らせよう。"
+      ],
+      [
+        "And tomorrow we finally open our bakery, right?",
+        "それで明日はついに工房を開くんだよね？"
+      ]
+    ],
+    "speakers": [
+      "Iris",
+      "Leo",
+      "Anju",
+      "Lumi",
+      "Anju",
+      "Leo",
+      "Iris",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "仮説検証・実験計画",
+      "explanation": "対照区を設け、条件を統制し、繰り返し測定することで偶然や交絡の影響を減らせる。相関だけで因果関係は確定しない。",
+      "vocabulary": [
+        [
+          "control group",
+          "対照区"
+        ],
+        [
+          "replicate",
+          "反復する"
+        ],
+        [
+          "correlation",
+          "相関"
+        ],
+        [
+          "cause",
+          "原因"
+        ],
+        [
+          "data",
+          "データ"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anju-s1-20",
+    "title": "S1 EP20 — The Grand Opening",
+    "topic": "ANJU — The Science of Magic ｜ 魔法工房の開店",
+    "kind": "ai",
+    "series": "anju",
+    "episode": 20,
+    "lines": [
+      [
+        "The first customers are already waiting outside!",
+        "最初のお客さんがもう外で待っているわ！"
+      ],
+      [
+        "The oven, mixer, and temperature sensors are ready.",
+        "オーブン、ミキサー、温度センサーは準備できてる。"
+      ],
+      [
+        "Check our ingredient labels and production records before opening.",
+        "開店前に原材料表示と製造記録を確認して。"
+      ],
+      [
+        "Your inventions are impressive, but consistent quality matters just as much.",
+        "発明は見事だけど、安定した品質も同じくらい大切よ。"
+      ],
+      [
+        "And what about the price? We can't give every cookie away.",
+        "値段はどうする？全部無料で配れないよ。"
+      ],
+      [
+        "We'll calculate our costs and listen to customers before expanding.",
+        "原価を計算してお客さんの声を聞いてから事業を広げよう。"
+      ],
+      [
+        "I used to think magic was all a baker needed. I was wrong.",
+        "以前は魔法だけあればお菓子が作れると思ってた。間違っていたわ。"
+      ],
+      [
+        "Look, Anju. A letter just arrived from the northern forest.",
+        "見てアンジュ。北の森から手紙が届いたよ。"
+      ],
+      [
+        "It says the trees are losing their fruit. They need our help.",
+        "木々が実をつけなくなっているって。私たちの助けが必要なんだ。"
+      ],
+      [
+        "Then our next adventure is about to begin!",
+        "じゃあ次の冒険が始まるね！"
+      ]
+    ],
+    "speakers": [
+      "Chloe",
+      "Leo",
+      "Anju",
+      "Iris",
+      "Lumi",
+      "Anju",
+      "Chloe",
+      "Leo",
+      "Anju",
+      "Lumi"
+    ],
+    "science": {
+      "title": "科学技術の商品化",
+      "explanation": "商品化には再現性、品質管理、安全性、原価、顧客の反応の確認が必要。実験で成功しただけでは販売に十分とは限らない。",
+      "vocabulary": [
+        [
+          "quality control",
+          "品質管理"
+        ],
+        [
+          "consistency",
+          "一貫性"
+        ],
+        [
+          "cost",
+          "原価"
+        ],
+        [
+          "customer",
+          "顧客"
+        ],
+        [
+          "prototype",
+          "試作品"
+        ]
+      ]
+    }
   }
 ]

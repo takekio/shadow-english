@@ -8,6 +8,7 @@ lessons=json.loads(Path('audio-lessons.json').read_text())
 manifest={}
 voices=['af_heart','am_michael','bf_emma']
 cast={'Miki':'af_heart','Ken':'am_michael','Daniel':'am_adam','Father':'am_michael','Mother':'af_bella','Staff':'af_nicole','Emma':'af_bella','Sophie':'bf_emma'}
+cast.update({'Anju':'af_heart','Lumi':'af_nicole','Leo':'am_michael','Iris':'bf_emma','Chloe':'af_bella'})
 pipelines={}
 def speak(line,voice):
     lang=voice[0]
