@@ -2854,5 +2854,885 @@
         ]
       ]
     }
+  },
+  {
+    "id": "takeshi-s1-01",
+    "title": "S1 EP01 — Let Me Introduce Myself",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 自己紹介",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 1,
+    "lines": [
+      [
+        "Hi, I don't think we've met before. I'm David.",
+        "こんにちは。初めてお会いしますよね。デイビッドです。"
+      ],
+      [
+        "Nice to meet you. I'm Takeshi, from Kio University in Japan.",
+        "はじめまして。日本の畿央大学のTakeshiです。"
+      ],
+      [
+        "What is your area of research?",
+        "どのような研究分野がご専門ですか？"
+      ],
+      [
+        "My background is in food science, and my research focuses on taste physiology and food preferences.",
+        "食品科学が専門で、味覚生理学と食品嗜好を中心に研究しています。"
+      ],
+      [
+        "Are you studying a particular aspect of taste?",
+        "味覚の特定の側面を研究されているのですか？"
+      ],
+      [
+        "I'm particularly interested in how we perceive dietary fats and why we find fatty foods so appealing.",
+        "特に食事由来の油脂をどう知覚し、なぜ油脂を含む食品に魅力を感じるかに関心があります。"
+      ],
+      [
+        "Do you focus more on sensory perception or physiological mechanisms?",
+        "感覚知覚と生理学的機構のどちらが中心ですか？"
+      ],
+      [
+        "Both, actually. I'm trying to understand the physiological mechanisms underlying fat preference.",
+        "実は両方です。油脂嗜好の背景にある生理学的機構を明らかにしようとしています。"
+      ],
+      [
+        "I'd love to hear more about your work.",
+        "ぜひ研究についてもっとお聞きしたいです。"
+      ],
+      [
+        "Of course. I'd also be interested to hear about your research.",
+        "もちろんです。私もあなたの研究についてお聞きしたいです。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "自己紹介",
+      "explanation": "所属と専門を自然に伝える",
+      "vocabulary": [
+        [
+          "My background is in",
+          "私の専門は～です"
+        ],
+        [
+          "My research focuses on",
+          "～を中心に研究しています"
+        ],
+        [
+          "I'm particularly interested in",
+          "特に～に関心があります"
+        ],
+        [
+          "underlying mechanisms",
+          "背景にある機構"
+        ],
+        [
+          "Nice to meet you",
+          "はじめまして"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-02",
+    "title": "S1 EP02 — What Is Your Research About?",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 研究分野の説明",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 2,
+    "lines": [
+      [
+        "I work on food texture. What about you?",
+        "私は食品の食感を研究しています。あなたは？"
+      ],
+      [
+        "I study how the sensory properties of food influence our preferences.",
+        "食品の感覚特性が嗜好にどう影響するか研究しています。"
+      ],
+      [
+        "Could you explain that in simple terms?",
+        "簡単に説明していただけますか？"
+      ],
+      [
+        "Even foods with the same fat content can differ in texture and sensory appeal.",
+        "同じ油脂含量でも食感や感覚的な魅力が異なることがあります。"
+      ],
+      [
+        "So you're looking at the link between food structure and perception?",
+        "食品構造と知覚の関係を調べているのですね？"
+      ],
+      [
+        "Exactly. I want to understand how physical properties influence oral sensing and behavioral responses.",
+        "そのとおりです。物理的性質が口腔内感知と行動応答にどう影響するか知りたいのです。"
+      ],
+      [
+        "Could that help with food formulation?",
+        "食品の配合設計にも役立ちますか？"
+      ],
+      [
+        "That's our long-term goal. We hope to design appealing foods with less fat.",
+        "それが長期的な目標です。油脂が少なくても魅力的な食品を設計したいと考えています。"
+      ],
+      [
+        "That sounds relevant to my work as well.",
+        "私の研究にも関連しそうですね。"
+      ],
+      [
+        "I'd be happy to discuss the connection between our research areas.",
+        "私たちの研究分野の関連についてぜひ議論したいです。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "研究分野の説明",
+      "explanation": "専門外の相手にも研究目的を説明する",
+      "vocabulary": [
+        [
+          "in simple terms",
+          "簡単に言うと"
+        ],
+        [
+          "sensory perception",
+          "感覚知覚"
+        ],
+        [
+          "behavioral response",
+          "行動応答"
+        ],
+        [
+          "food formulation",
+          "食品の配合設計"
+        ],
+        [
+          "the link between",
+          "～の関連"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-03",
+    "title": "S1 EP03 — Why Do We Prefer Fat?",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 油脂嗜好の研究背景",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 3,
+    "lines": [
+      [
+        "Why are fatty foods often so appealing?",
+        "なぜ油脂を含む食品は魅力的なことが多いのでしょうか？"
+      ],
+      [
+        "Fat provides energy, but its appeal isn't simply a matter of energy density.",
+        "油脂はエネルギーを供給しますが、その魅力は単にエネルギー密度だけでは説明できません。"
+      ],
+      [
+        "Are texture and aroma important as well?",
+        "食感や香りも重要ですか？"
+      ],
+      [
+        "Yes. Several sensory cues can contribute to palatability.",
+        "はい。複数の感覚的な手がかりが嗜好性に寄与します。"
+      ],
+      [
+        "How do you separate oral cues from effects that occur after ingestion?",
+        "口腔内の手がかりと摂取後の影響をどう区別しますか？"
+      ],
+      [
+        "We focus on behavioral responses during very short periods of access to a stimulus.",
+        "刺激を提示した直後の短時間の行動応答に着目しています。"
+      ],
+      [
+        "Does that completely eliminate post-ingestive influences?",
+        "摂取後の影響を完全に排除できますか？"
+      ],
+      [
+        "Not necessarily. Previous experience and physiological state can still affect behavior.",
+        "必ずしもそうではありません。過去の経験や生理状態も行動に影響し得ます。"
+      ],
+      [
+        "So interpretation requires careful experimental controls.",
+        "解釈には慎重な実験条件の統制が必要ですね。"
+      ],
+      [
+        "Exactly. We need to distinguish between several possible explanations.",
+        "そのとおりです。複数の可能な説明を区別する必要があります。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "油脂嗜好の研究背景",
+      "explanation": "口腔感覚と摂取後の影響を区別する",
+      "vocabulary": [
+        [
+          "energy density",
+          "エネルギー密度"
+        ],
+        [
+          "palatability",
+          "嗜好性"
+        ],
+        [
+          "oral cues",
+          "口腔内の手がかり"
+        ],
+        [
+          "post-ingestive effects",
+          "摂取後の影響"
+        ],
+        [
+          "distinguish between",
+          "～を区別する"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-04",
+    "title": "S1 EP04 — How Taste Works",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 味覚の受容機構",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 4,
+    "lines": [
+      [
+        "What happens when fat enters the oral cavity?",
+        "油脂が口腔内に入ると何が起こりますか？"
+      ],
+      [
+        "One proposed mechanism involves the release and detection of free fatty acids.",
+        "提唱されている機構の一つは遊離脂肪酸の遊離と感知です。"
+      ],
+      [
+        "Is lingual lipase involved in that process?",
+        "その過程には舌リパーゼが関与しますか？"
+      ],
+      [
+        "It may contribute to lipid hydrolysis, depending on the species and experimental conditions.",
+        "動物種や実験条件によって脂質の加水分解に寄与する可能性があります。"
+      ],
+      [
+        "Which receptors are you interested in?",
+        "どの受容体に関心がありますか？"
+      ],
+      [
+        "I'm interested in fatty acid sensing pathways, including GPR one twenty and GPR forty.",
+        "GPR120やGPR40などを含む脂肪酸感知経路に関心があります。"
+      ],
+      [
+        "Can receptor activation explain the entire preference response?",
+        "受容体の活性化だけで嗜好反応全体を説明できますか？"
+      ],
+      [
+        "Probably not. Texture, aroma, learning, and other physiological factors may also contribute.",
+        "おそらくできません。食感、香り、学習、その他の生理的要因も寄与する可能性があります。"
+      ],
+      [
+        "How would you test the contribution of a specific pathway?",
+        "特定の経路の寄与をどう検証しますか？"
+      ],
+      [
+        "We would need targeted experiments and appropriate controls before drawing a causal conclusion.",
+        "因果関係を結論づける前に標的を絞った実験と適切な対照が必要です。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "味覚の受容機構",
+      "explanation": "脂肪酸感知の仮説を慎重に述べる",
+      "vocabulary": [
+        [
+          "taste receptor",
+          "味覚受容体"
+        ],
+        [
+          "free fatty acid",
+          "遊離脂肪酸"
+        ],
+        [
+          "lingual lipase",
+          "舌リパーゼ"
+        ],
+        [
+          "signal transduction",
+          "情報伝達"
+        ],
+        [
+          "may contribute to",
+          "～に寄与する可能性がある"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-05",
+    "title": "S1 EP05 — The Role of Emulsification",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 乳化状態と油脂嗜好",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 5,
+    "lines": [
+      [
+        "What are you currently working on?",
+        "現在はどのような研究に取り組んでいますか？"
+      ],
+      [
+        "I'm investigating how the physical properties of emulsions influence fat preference.",
+        "乳化液の物理的性質が油脂嗜好にどう影響するか研究しています。"
+      ],
+      [
+        "Are you referring to the size of the oil droplets?",
+        "油滴の大きさのことですか？"
+      ],
+      [
+        "Exactly. Our hypothesis is that droplet size may affect the availability of fatty acids in the oral cavity.",
+        "そのとおりです。油滴径が口腔内での脂肪酸の利用可能性に影響するのではないかと考えています。"
+      ],
+      [
+        "Through the action of lingual lipase?",
+        "舌リパーゼの作用を介してですか？"
+      ],
+      [
+        "That's one possibility. We're interested in whether droplet size influences lipid hydrolysis and subsequent fatty acid sensing.",
+        "それは一つの可能性です。油滴径が脂質の加水分解とその後の脂肪酸感知に影響するかに関心があります。"
+      ],
+      [
+        "How do you assess the behavioral responses?",
+        "行動応答はどう評価しますか？"
+      ],
+      [
+        "We use brief-access licking tests in mice to assess immediate responses to lipid emulsions.",
+        "マウスの短時間リック試験を用いて乳化油脂への即時的な応答を評価しています。"
+      ],
+      [
+        "What is the ultimate goal of your research?",
+        "研究の最終的な目標は何ですか？"
+      ],
+      [
+        "Ultimately, we hope to develop foods that maintain their sensory appeal while reducing their fat content.",
+        "最終的には油脂含量を低減しても感覚的な魅力を維持できる食品の開発を目指しています。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "乳化状態と油脂嗜好",
+      "explanation": "油滴径と短時間リック試験を説明する",
+      "vocabulary": [
+        [
+          "oil droplet size",
+          "油滴径"
+        ],
+        [
+          "oral cavity",
+          "口腔内"
+        ],
+        [
+          "lipid hydrolysis",
+          "脂質の加水分解"
+        ],
+        [
+          "brief-access licking test",
+          "短時間リック試験"
+        ],
+        [
+          "Our hypothesis is that",
+          "私たちの仮説は～です"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-06",
+    "title": "S1 EP06 — What Are You Working on Now?",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 現在の研究",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 6,
+    "lines": [
+      [
+        "How is your current project going?",
+        "現在の研究はどのように進んでいますか？"
+      ],
+      [
+        "At this stage, we're working on controlling oil droplet size in oil-in-water emulsions.",
+        "現段階では水中油滴型乳化液の油滴径の制御に取り組んでいます。"
+      ],
+      [
+        "What size range are you aiming for?",
+        "どの程度の粒径を目指していますか？"
+      ],
+      [
+        "Our target is roughly one tenth of a micrometer to one micrometer.",
+        "目標はおよそ0.1から1マイクロメートルです。"
+      ],
+      [
+        "Is it difficult to prepare stable samples in that range?",
+        "その範囲で安定した試料を調製するのは難しいですか？"
+      ],
+      [
+        "Yes. We need to optimize the preparation conditions and screen candidate emulsifiers.",
+        "はい。調製条件を最適化し候補乳化剤を選別する必要があります。"
+      ],
+      [
+        "Could the emulsifier itself affect preference?",
+        "乳化剤自体が嗜好に影響する可能性はありますか？"
+      ],
+      [
+        "Absolutely. That's why we want to evaluate the behavioral effects of the emulsifier itself.",
+        "もちろんです。そのため乳化剤自体の行動への影響を評価したいのです。"
+      ],
+      [
+        "What comes next once you have suitable samples?",
+        "適切な試料が得られた後は何をしますか？"
+      ],
+      [
+        "We'll compare behavioral responses while keeping other relevant conditions as constant as possible.",
+        "他の関連条件を可能な限り一定にして行動応答を比較する予定です。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "現在の研究",
+      "explanation": "進行中の実験と課題を説明する",
+      "vocabulary": [
+        [
+          "at this stage",
+          "現段階では"
+        ],
+        [
+          "particle size distribution",
+          "粒子径分布"
+        ],
+        [
+          "keep constant",
+          "一定に保つ"
+        ],
+        [
+          "screen candidate emulsifiers",
+          "候補乳化剤を選別する"
+        ],
+        [
+          "preliminary work",
+          "予備的検討"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-07",
+    "title": "S1 EP07 — Have You Read This Paper?",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 先行研究の議論",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 7,
+    "lines": [
+      [
+        "Have you come across any interesting papers on emulsion structure recently?",
+        "最近、乳化構造に関する興味深い論文を見かけましたか？"
+      ],
+      [
+        "I've been looking for studies that relate droplet size to oral processing and preference.",
+        "油滴径と口腔内処理や嗜好の関係を調べる研究を探しています。"
+      ],
+      [
+        "Some studies focus on digestion rather than immediate sensory responses.",
+        "消化に重点を置き即時的な感覚応答を扱わない研究もありますね。"
+      ],
+      [
+        "That's an important distinction. The time scale is quite different.",
+        "重要な違いですね。時間スケールがかなり異なります。"
+      ],
+      [
+        "Would you expect smaller droplets to be more appealing?",
+        "小さな油滴の方が魅力的だと予想しますか？"
+      ],
+      [
+        "It's a possibility, but I wouldn't assume that without a direct comparison.",
+        "可能性はありますが直接比較せずにそう仮定することはしません。"
+      ],
+      [
+        "You would also have to account for differences in viscosity.",
+        "粘度の違いも考慮する必要がありますね。"
+      ],
+      [
+        "Exactly. We need to characterize the samples carefully before interpreting preference data.",
+        "そのとおりです。嗜好データを解釈する前に試料の特性を慎重に評価する必要があります。"
+      ],
+      [
+        "I'll send you a paper that might be relevant.",
+        "関連しそうな論文を送りますね。"
+      ],
+      [
+        "Thank you. I'd really appreciate that.",
+        "ありがとうございます。大変助かります。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "先行研究の議論",
+      "explanation": "文献と仮説を区別する",
+      "vocabulary": [
+        [
+          "Have you come across",
+          "～を見たことがありますか"
+        ],
+        [
+          "consistent with",
+          "～と整合する"
+        ],
+        [
+          "rule out",
+          "除外する"
+        ],
+        [
+          "direct comparison",
+          "直接比較"
+        ],
+        [
+          "follow up on",
+          "～をさらに検討する"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-08",
+    "title": "S1 EP08 — During the Coffee Break",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 休憩時間の雑談",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 8,
+    "lines": [
+      [
+        "Hi, Takeshi. How are you finding the conference so far?",
+        "こんにちは、Takeshi。これまでの学会はいかがですか？"
+      ],
+      [
+        "Very interesting. I've heard several talks that are relevant to my research.",
+        "とても興味深いです。自分の研究に関連する講演をいくつか聞きました。"
+      ],
+      [
+        "Is this your first time at this conference?",
+        "この学会は初めてですか？"
+      ],
+      [
+        "Yes. It's a great opportunity to meet people from different fields.",
+        "はい。異なる分野の人と出会う良い機会ですね。"
+      ],
+      [
+        "Do you also teach at your university?",
+        "大学では教育も担当していますか？"
+      ],
+      [
+        "Yes, I teach food science and related subjects. I enjoy discussing science with students.",
+        "はい、食品科学や関連科目を教えています。学生と科学について議論するのが好きです。"
+      ],
+      [
+        "How do you make time for both teaching and research?",
+        "教育と研究の両方の時間をどう確保していますか？"
+      ],
+      [
+        "It's not always easy, but I try to plan experiments around my teaching schedule.",
+        "いつも簡単ではありませんが授業日程に合わせて実験を計画しています。"
+      ],
+      [
+        "Well, I should get to the next session. It was lovely talking to you.",
+        "そろそろ次のセッションに行かなくては。お話できてよかったです。"
+      ],
+      [
+        "Likewise. Enjoy the rest of the conference!",
+        "私もです。残りの学会も楽しんでください！"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "休憩時間の雑談",
+      "explanation": "自然な会話の開始と終了",
+      "vocabulary": [
+        [
+          "How are you finding",
+          "～はいかがですか"
+        ],
+        [
+          "Is this your first time",
+          "初めてですか"
+        ],
+        [
+          "make time for",
+          "～の時間を作る"
+        ],
+        [
+          "around my schedule",
+          "予定に合わせて"
+        ],
+        [
+          "Enjoy the rest of",
+          "残りの～も楽しんでください"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-09",
+    "title": "S1 EP09 — We Have Similar Interests",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 共通する研究テーマ",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 9,
+    "lines": [
+      [
+        "Our lab specializes in emulsion characterization, but we don't have a behavioral testing system.",
+        "私たちの研究室は乳化液の特性評価が専門ですが行動試験のシステムはありません。"
+      ],
+      [
+        "That sounds complementary to our work. We have experience with licking behavior in mice.",
+        "私たちの研究を補完しそうですね。マウスのリック行動を評価する経験があります。"
+      ],
+      [
+        "Could we compare emulsions with different droplet sizes using your approach?",
+        "あなたの手法で異なる油滴径の乳化液を比較できますか？"
+      ],
+      [
+        "Potentially, yes. We'd need to agree on the sample composition and experimental conditions first.",
+        "可能性はあります。まず試料の組成と実験条件について合意する必要があります。"
+      ],
+      [
+        "We could provide detailed information on droplet size and stability.",
+        "油滴径と安定性について詳しい情報を提供できます。"
+      ],
+      [
+        "That would be very useful. We'd also need to discuss the relevant ethical approvals.",
+        "大変役立ちますね。関連する倫理審査の承認についても話し合う必要があります。"
+      ],
+      [
+        "Perhaps we could start with a small feasibility study.",
+        "小規模な実現可能性の検討から始められるかもしれません。"
+      ],
+      [
+        "I agree. We can explore the possibility without committing to a full project yet.",
+        "賛成です。本格的な研究をまだ確約せず可能性を探れます。"
+      ],
+      [
+        "Would you be available for an online meeting after the conference?",
+        "学会後にオンライン会議はいかがですか？"
+      ],
+      [
+        "Certainly. Let's exchange contact details and find a suitable time.",
+        "もちろんです。連絡先を交換し都合の良い時間を探しましょう。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "共通する研究テーマ",
+      "explanation": "共同研究の可能性を探る",
+      "vocabulary": [
+        [
+          "complementary expertise",
+          "相補的な専門性"
+        ],
+        [
+          "feasibility study",
+          "実現可能性の検討"
+        ],
+        [
+          "ethical approval",
+          "倫理審査の承認"
+        ],
+        [
+          "explore the possibility",
+          "可能性を探る"
+        ],
+        [
+          "without committing to",
+          "～を確約せずに"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-10",
+    "title": "S1 EP10 — Let's Keep in Touch",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 連絡先交換・今後の交流",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 10,
+    "lines": [
+      [
+        "I've really enjoyed our discussion about food preference.",
+        "食品嗜好についての議論はとても楽しかったです。"
+      ],
+      [
+        "So have I. Your perspective on food texture was especially helpful.",
+        "私もです。食品の食感についての視点が特に参考になりました。"
+      ],
+      [
+        "Would you mind sharing your contact information?",
+        "連絡先を教えていただけますか？"
+      ],
+      [
+        "Not at all. Here's my business card.",
+        "もちろんです。こちらが名刺です。"
+      ],
+      [
+        "May I send you a follow-up email next week?",
+        "来週フォローアップのメールを送ってもよいですか？"
+      ],
+      [
+        "Please do. I can also share a brief summary of our research interests.",
+        "ぜひ。私たちの研究関心について簡単な概要も共有できます。"
+      ],
+      [
+        "That would help us identify potential areas of collaboration.",
+        "共同研究の可能性がある分野を見つけるのに役立ちそうです。"
+      ],
+      [
+        "I agree. We can take it from there and see what might be feasible.",
+        "賛成です。そこから何が実現可能か検討しましょう。"
+      ],
+      [
+        "It was a pleasure meeting you. Let's keep in touch.",
+        "お会いできてよかったです。連絡を取り合いましょう。"
+      ],
+      [
+        "Likewise. I look forward to continuing our discussion.",
+        "私もです。今後も議論を続けることを楽しみにしています。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "連絡先交換・今後の交流",
+      "explanation": "丁寧に締めくくり次の連絡につなげる",
+      "vocabulary": [
+        [
+          "Would you mind",
+          "～していただけますか"
+        ],
+        [
+          "follow-up email",
+          "フォローアップメール"
+        ],
+        [
+          "share a brief summary",
+          "簡単な概要を共有する"
+        ],
+        [
+          "keep in touch",
+          "連絡を取り合う"
+        ],
+        [
+          "I look forward to",
+          "～を楽しみにしています"
+        ]
+      ]
+    }
   }
 ]
