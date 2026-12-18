@@ -33,3 +33,25 @@ for lesson in lessons:
         full=base/'full.mp3'; encode(np.concatenate(pieces),full)
         manifest.setdefault(lesson['id'],{})[voice]={'urls':urls,'starts':starts,'full':'./'+str(full.relative_to('site'))}
 (root/'manifest.json').write_text(json.dumps(manifest))
+
+# Shared, compact, on-demand dictionary clips (one file per word and voice).
+# Use main character voices rather than rendering every speaker's vocabulary.
+import re
+word_sets = {'af_heart': set(), 'am_michael': set()}
+for lesson in lessons:
+    voice = 'am_michael' if lesson.get('series') == 'takeshi' else 'af_heart'
+    for line, _ in lesson['lines']:
+        word_sets[voice].update(re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", line.lower().replace("’", "'").replace("‘", "'")))
+for voice, vocabulary in word_sets.items():
+    folder = root / 'words' / voice
+    folder.mkdir(parents=True, exist_ok=True)
+    for word in sorted(vocabulary):
+        path = folder / (word.replace("'", "_") + '.mp3')
+        if path.exists() and path.stat().st_size > 0:
+            continue
+        try:
+            encode(speak(word + '.', voice), path)
+        except Exception as exc:
+            path.unlink(missing_ok=True)
+            print(f'Word clip unavailable: {voice} {word}: {exc}', flush=True)
+    print(f'Word audio: {voice}: {len(vocabulary)} entries', flush=True)
