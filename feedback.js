@@ -10,22 +10,46 @@ $('evaluate').onclick=evaluate;
 const android=/Android/i.test(navigator.userAgent);
 const appleMobile=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const lowMemory=appleMobile||(navigator.deviceMemory>0&&navigator.deviceMemory<=3);
-let nativeTimer=0,nativeActive=false;
-function stopNative(abort=false){clearTimeout(nativeTimer);const r=recognition;recognition=null;nativeActive=false;$('nativeASR').textContent='軽量音声認識を開始';if(r)try{abort?r.abort():r.stop()}catch{}}
+let nativeTimer=0,nativeActive=false,audioRouteGeneration=0;
+function setAudioRoute(type){try{if(navigator.audioSession)navigator.audioSession.type=type}catch{}}
+function restorePlaybackRoute(){
+ if(recording||nativeActive)return;
+ const generation=++audioRouteGeneration;
+ setAudioRoute('playback');
+ // Safari may release its microphone audio session asynchronously.
+ for(const delay of [250,800,1500])setTimeout(()=>{if(generation===audioRouteGeneration&&!recording&&!nativeActive)setAudioRoute('playback')},delay);
+}
+function captureAudioRoute(){audioRouteGeneration++;setAudioRoute('play-and-record')}
+function playbackRouteReady(){if(recording||nativeActive)return false;setAudioRoute('playback');return true}
+function stopNative(abort=false){
+ clearTimeout(nativeTimer);const r=recognition;recognition=null;nativeActive=false;
+ $('nativeASR').textContent='軽量音声認識を開始';
+ if(abort&&r)try{r.abort()}catch{}
+ restorePlaybackRoute();
+}
+function requestNativeEnd(r){
+ if(recognition!==r)return;
+ clearTimeout(nativeTimer);
+ try{r.stop()}catch{stopNative(true);return}
+ nativeTimer=setTimeout(()=>{if(recognition===r){stopNative(true);if($('transcript').value.trim())evaluate();$('asrStatus').textContent='軽量認識を終了しました。必要に応じて英文を修正してください。';restorePlaybackRoute()}},3500);
+}
 function nativeASR(){
  if(recording)return;
- if(nativeActive){try{recognition.stop()}catch{stopNative(true)}return}
+ if(nativeActive){requestNativeEnd(recognition);return}
  const R=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(!R){$('asrStatus').textContent='このブラウザでは音声認識非対応です。英文欄のキーボード音声入力または手入力をご利用ください。';return}
  cancelASR();stopWordAudio();stop();$('recorded').pause();const token=session;let result='',error=false;
- const r=new R();recognition=r;nativeActive=true;r.lang='en-US';r.continuous=true;r.interimResults=true;
+ const r=new R();recognition=r;nativeActive=true;r.lang='en-US';r.continuous=true;r.interimResults=true;captureAudioRoute();
  $('nativeASR').textContent='軽量音声認識を終了';$('asrStatus').textContent='もう一度英文を発話してください（録音済み音声の認識ではありません）。';
  r.onresult=e=>{if(token!==session||recognition!==r)return;result=Array.from(e.results).map(x=>x[0].transcript).join(' ').trim();if(result)$('transcript').value=result};
- r.onerror=e=>{if(recognition!==r)return;error=true;$('asrStatus').textContent='軽量音声認識エラー：'+e.error+'。再試行または手入力できます。'};
- r.onend=()=>{if(recognition!==r)return;stopNative();if(result){evaluate();$('asrStatus').textContent='再発話の内容評価が完了しました。録音波形・速度とは別の発話です。'}else if(!error)$('asrStatus').textContent='英文を認識できませんでした。再試行してください。'};
- try{r.start();nativeTimer=setTimeout(()=>{if(recognition===r){try{r.stop()}catch{}setTimeout(()=>{if(recognition===r){stopNative(true);if(result)evaluate();$('asrStatus').textContent='軽量認識を終了しました。必要に応じて英文を修正してください。'}},3000)}},180000)}catch(e){stopNative(true);$('asrStatus').textContent='音声認識を開始できません：'+e.message}
+ r.onerror=e=>{if(recognition!==r)return;error=true;$('asrStatus').textContent='軽量音声認識エラー：'+e.error+'。再試行または手入力できます。';stopNative(true)};
+ r.onend=()=>{if(recognition!==r)return;stopNative();if(result){evaluate();$('asrStatus').textContent='再発話の内容評価が完了しました。録音波形・速度とは別の発話です。'}else if(!error)$('asrStatus').textContent='英文を認識できませんでした。再試行してください。';restorePlaybackRoute()};
+ try{r.start();nativeTimer=setTimeout(()=>requestNativeEnd(r),180000)}catch(e){stopNative(true);$('asrStatus').textContent='音声認識を開始できません：'+e.message}
 }
 $('nativeASR').onclick=nativeASR;
+$('recorded').addEventListener('play',()=>{if(!playbackRouteReady())$('recorded').pause()});
+media.addEventListener('play',()=>{if(!playbackRouteReady())stop()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')restorePlaybackRoute()});
 $('nativeASR').hidden=!lowMemory;
 if(lowMemory){$('retryASR').hidden=true;$('androidNote').textContent='軽量モード：録音後、必要に応じて再発話して文字起こしします。Whisperモデルは読み込みません。';}
 
@@ -57,7 +81,7 @@ async function transcribeBlob(blob, token){
 $('retryASR').onclick=()=>transcribeBlob(lastBlob,session);
 
 $('androidNote').hidden=!(android||lowMemory);
-function unlock(){recording=false;$('record').disabled=false;$('stopRecord').disabled=true;refreshTarget()}
+function unlock(){recording=false;$('record').disabled=false;$('stopRecord').disabled=true;refreshTarget();restorePlaybackRoute()}
 function micError(e){return ({NotAllowedError:'マイクの使用が拒否されました。Chromeのサイト設定とAndroidのアプリ権限を確認してください。',NotFoundError:'マイクが見つかりません。',NotReadableError:'マイクを利用できません。他の録音・通話アプリを終了してください。',AbortError:'マイクの起動が中断されました。',SecurityError:'マイクの使用がセキュリティ設定で禁止されています。',NotSupportedError:'このブラウザは録音形式に対応していません。'})[e?.name]||'録音できませんでした：'+(e?.name||'不明なエラー')+' '+(e?.message||'')}
 function makeRecorder(input){for(const mimeType of ['audio/webm;codecs=opus','audio/webm','audio/mp4','audio/ogg;codecs=opus']){try{if(MediaRecorder.isTypeSupported?.(mimeType))return new MediaRecorder(input,{mimeType})}catch{}}return new MediaRecorder(input)}
 $('record').onclick=async()=>{
@@ -69,7 +93,7 @@ $('record').onclick=async()=>{
  try{
   if(!window.isSecureContext||!navigator.mediaDevices?.getUserMedia)throw new Error('HTTPSのChromeまたはSafariで開いてください。');
   if(typeof MediaRecorder==='undefined')throw new Error('このブラウザは録音に対応していません。');
-  input=await navigator.mediaDevices.getUserMedia({audio:true});stream=input;recorder=makeRecorder(input);rec=recorder;
+  captureAudioRoute();input=await navigator.mediaDevices.getUserMedia({audio:true});stream=input;recorder=makeRecorder(input);rec=recorder;
   recorder.ondataavailable=e=>{if(e.data?.size)parts.push(e.data)};
   recorder.onerror=e=>fail(e.error||e);
   recorder.onstop=()=>{
