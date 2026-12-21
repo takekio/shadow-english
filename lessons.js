@@ -3426,3 +3426,356 @@ lessons.push(...[
     }
   }
 ]);
+
+lessons.push(...[
+  {
+    "id": "takeshi-s1-11",
+    "title": "S1 EP11 — Planning the First Meeting",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 共同研究の初回会議",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 11,
+    "lines": [
+      [
+        "Thanks for making time to meet today.",
+        "今日はお時間をいただきありがとうございます。"
+      ],
+      [
+        "My pleasure. Shall we start by defining our research question?",
+        "こちらこそ。まず研究課題を明確にしましょうか。"
+      ],
+      [
+        "I'd like to focus on how droplet size affects fat preference.",
+        "油滴径が油脂嗜好にどう影響するかに焦点を当てたいです。"
+      ],
+      [
+        "That sounds manageable. Which variables should we control?",
+        "実施できそうですね。どの変数を制御すべきでしょうか。"
+      ],
+      [
+        "We should keep the oil concentration and emulsifier concentration constant.",
+        "油脂濃度と乳化剤濃度を一定にすべきです。"
+      ],
+      [
+        "Agreed. We can also measure viscosity before testing.",
+        "賛成です。試験前に粘度も測定できます。"
+      ],
+      [
+        "Let's draft a protocol and discuss it next week.",
+        "実験計画書の草案を作り、来週議論しましょう。"
+      ],
+      [
+        "Perfect. I'll send you my notes tomorrow.",
+        "いいですね。明日メモを送ります。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "共同研究の初回会議",
+      "explanation": "共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "define our research question",
+          "研究課題を明確にする"
+        ],
+        [
+          "keep constant",
+          "一定に保つ"
+        ],
+        [
+          "draft a protocol",
+          "実験計画書の草案を作る"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-12",
+    "title": "S1 EP12 — Choosing an Emulsifier",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 乳化剤の選定",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 12,
+    "lines": [
+      [
+        "How do you plan to choose an emulsifier?",
+        "乳化剤はどのように選ぶ予定ですか？"
+      ],
+      [
+        "First, we need to find one that has little effect on preference.",
+        "まず嗜好への影響が小さいものを見つける必要があります。"
+      ],
+      [
+        "Could you test the emulsifier in water without oil?",
+        "油脂を含まない水溶液で乳化剤を試験できますか？"
+      ],
+      [
+        "Yes. We'd compare several concentrations with a water control.",
+        "はい。複数の濃度を水対照と比較します。"
+      ],
+      [
+        "What if the mice avoid the highest concentration?",
+        "最高濃度をマウスが避けた場合はどうしますか？"
+      ],
+      [
+        "Then we'd consider a lower concentration or a different emulsifier.",
+        "その場合は低濃度または別の乳化剤を検討します。"
+      ],
+      [
+        "That should help reduce potential confounding effects.",
+        "交絡の可能性を減らすのに役立ちそうですね。"
+      ],
+      [
+        "Exactly. We want to isolate the effect of droplet size.",
+        "そのとおりです。油滴径の影響を切り分けたいのです。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "乳化剤の選定",
+      "explanation": "共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "water control",
+          "水対照"
+        ],
+        [
+          "confounding effects",
+          "交絡の影響"
+        ],
+        [
+          "isolate the effect",
+          "影響を切り分ける"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-13",
+    "title": "S1 EP13 — Measuring Droplet Size",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 油滴径の測定",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 13,
+    "lines": [
+      [
+        "Have you managed to reduce the droplet size yet?",
+        "油滴径を小さくすることはできましたか？"
+      ],
+      [
+        "Not quite. We're still optimizing the preparation conditions.",
+        "まだ十分ではありません。調製条件を最適化しているところです。"
+      ],
+      [
+        "What size range are you aiming for?",
+        "どの粒径範囲を目指していますか？"
+      ],
+      [
+        "Ideally, between a tenth of a micrometer and one micrometer.",
+        "理想的には0.1から1マイクロメートルです。"
+      ],
+      [
+        "Will you report the average size or the full distribution?",
+        "平均粒径と粒径分布のどちらを報告しますか？"
+      ],
+      [
+        "Both. The average alone might hide larger droplets.",
+        "両方です。平均だけでは大きな油滴を見落とす可能性があります。"
+      ],
+      [
+        "Good point. We should also check stability over time.",
+        "良い指摘ですね。経時的な安定性も確認すべきです。"
+      ],
+      [
+        "Absolutely. Especially under the conditions used for behavioral testing.",
+        "もちろんです。特に行動試験で用いる条件下で確認します。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "油滴径の測定",
+      "explanation": "共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "size range",
+          "粒径範囲"
+        ],
+        [
+          "full distribution",
+          "分布全体"
+        ],
+        [
+          "stability over time",
+          "経時的な安定性"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-14",
+    "title": "S1 EP14 — Why Brief-Access Tests?",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 短時間リック試験の意義",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 14,
+    "lines": [
+      [
+        "Why do you use brief-access licking tests?",
+        "なぜ短時間リック試験を用いるのですか？"
+      ],
+      [
+        "We're interested in the immediate oral response to fat.",
+        "油脂に対する口腔内の即時応答に関心があるからです。"
+      ],
+      [
+        "How long does each trial usually last?",
+        "各試行は通常どのくらい続きますか？"
+      ],
+      [
+        "We use short trials to limit the influence of postingestive feedback.",
+        "摂取後のフィードバックの影響を抑えるため短い試行を用います。"
+      ],
+      [
+        "Do you look at the total number of licks?",
+        "総リック数を調べますか？"
+      ],
+      [
+        "Yes, but we also examine changes in licking over time.",
+        "はい。ただしリック行動の時間的変化も調べます。"
+      ],
+      [
+        "That might reveal differences in the initial response.",
+        "初期応答の違いが明らかになるかもしれませんね。"
+      ],
+      [
+        "Exactly. That's what we'd like to investigate in more detail.",
+        "そのとおりです。それをさらに詳しく調べたいのです。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "短時間リック試験の意義",
+      "explanation": "共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "immediate oral response",
+          "口腔内の即時応答"
+        ],
+        [
+          "postingestive feedback",
+          "摂取後のフィードバック"
+        ],
+        [
+          "initial response",
+          "初期応答"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-15",
+    "title": "S1 EP15 — Interpreting an Unexpected Result",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 予想外の結果の解釈",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 15,
+    "lines": [
+      [
+        "What if smaller droplets don't increase fat preference?",
+        "小さな油滴が油脂嗜好を高めなかったらどうしますか？"
+      ],
+      [
+        "That would be interesting, even if it contradicts our hypothesis.",
+        "仮説に反していても興味深い結果です。"
+      ],
+      [
+        "Could other physical properties explain the result?",
+        "他の物理的特性で結果を説明できるでしょうか？"
+      ],
+      [
+        "Possibly. We'd need to consider viscosity and emulsion stability.",
+        "可能性はあります。粘度と乳化安定性を考慮する必要があります。"
+      ],
+      [
+        "Would you repeat the experiment with a different formulation?",
+        "別の配合で実験を繰り返しますか？"
+      ],
+      [
+        "Yes, if we can control the relevant variables more carefully.",
+        "関連変数をより慎重に制御できるなら、そうします。"
+      ],
+      [
+        "So you wouldn't draw a conclusion from one experiment?",
+        "つまり一つの実験だけで結論を出さないのですね？"
+      ],
+      [
+        "Exactly. We need more evidence before making a strong claim.",
+        "そのとおりです。強い主張をするにはさらに証拠が必要です。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "予想外の結果の解釈",
+      "explanation": "共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "contradict our hypothesis",
+          "仮説に反する"
+        ],
+        [
+          "draw a conclusion",
+          "結論を出す"
+        ],
+        [
+          "make a strong claim",
+          "強い主張をする"
+        ]
+      ]
+    }
+  }
+]);
