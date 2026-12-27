@@ -48,4 +48,4 @@ $('challengeToggle').onclick=()=>{const panel=$('challengePanel');panel.hidden=!
 $('exportStudy').onclick=()=>{accrue();if(playing&&!media.paused)start=Date.now();StudyLog.exportFile()};
 $('importStudy').onclick=()=>$('importStudyFile').click();
 $('importStudyFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>15000000)throw Error('ファイルが大きすぎます');StudyLog.merge(await f.text());save();$('studyTransfer').textContent='記録を取り込みました。'}catch(err){$('studyTransfer').textContent='取り込めません：'+err.message}finally{e.target.value=''}};
-window.addEventListener('pagehide',()=>{stop();stream?.getTracks().forEach(t=>t.stop())});save();selectLesson();if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+window.addEventListener('pagehide',()=>{stop();stream?.getTracks().forEach(t=>t.stop())});save();selectLesson();StudySync.init(()=>StudyLog.render(lesson.series||'normal',lesson.id));if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});

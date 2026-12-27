@@ -3779,3 +3779,356 @@ lessons.push(...[
     }
   }
 ]);
+
+lessons.push(...[
+  {
+    "id": "takeshi-s1-16",
+    "title": "S1 EP16 — Explaining a Research Poster",
+    "topic": "TAKESHI — Science Beyond Borders ｜ ポスター発表",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 16,
+    "lines": [
+      [
+        "Could you walk me through your poster?",
+        "ポスターの内容を説明していただけますか？"
+      ],
+      [
+        "Of course. We're investigating how emulsion structure influences fat preference.",
+        "もちろんです。乳化構造が油脂嗜好にどう影響するかを調べています。"
+      ],
+      [
+        "What's the main question you're trying to answer?",
+        "明らかにしたい主な疑問は何ですか？"
+      ],
+      [
+        "We want to know whether droplet size affects oral perception.",
+        "油滴径が口腔内での知覚に影響するかを知りたいのです。"
+      ],
+      [
+        "Which figure should I look at first?",
+        "最初にどの図を見るべきですか？"
+      ],
+      [
+        "This one shows how we plan to compare the different emulsions.",
+        "この図は異なる乳化液をどのように比較する予定かを示しています。"
+      ],
+      [
+        "I see. That makes the approach much clearer.",
+        "なるほど。研究のアプローチがよく分かりました。"
+      ],
+      [
+        "Please let me know if anything needs clarification.",
+        "不明な点があれば、ぜひお知らせください。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "ポスター発表",
+      "explanation": "国際学会と共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "walk me through",
+          "順を追って説明する"
+        ],
+        [
+          "the main question",
+          "主な研究課題"
+        ],
+        [
+          "need clarification",
+          "説明が必要である"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-17",
+    "title": "S1 EP17 — Handling a Challenging Question",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 難しい質問への対応",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 17,
+    "lines": [
+      [
+        "How can you rule out differences in texture?",
+        "食感の違いによる影響をどう除外できますか？"
+      ],
+      [
+        "That's a very important point. We can't rule them out yet.",
+        "非常に重要な点です。現時点では除外できていません。"
+      ],
+      [
+        "Would measuring viscosity help address that concern?",
+        "粘度測定はその懸念に対応するのに役立ちますか？"
+      ],
+      [
+        "Yes. We also need to consider other physical properties.",
+        "はい。他の物理的特性も考慮する必要があります。"
+      ],
+      [
+        "So the findings are still preliminary?",
+        "つまり結果はまだ予備的なものなのですね？"
+      ],
+      [
+        "Exactly. We should be cautious about interpreting them at this stage.",
+        "そのとおりです。この段階では慎重に解釈すべきです。"
+      ],
+      [
+        "I appreciate your honest answer to my question.",
+        "率直に答えてくださりありがとうございます。"
+      ],
+      [
+        "Thank you. Your question helps us improve our experimental design.",
+        "ありがとうございます。その質問は実験計画の改善に役立ちます。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "難しい質問への対応",
+      "explanation": "国際学会と共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "rule out",
+          "可能性を除外する"
+        ],
+        [
+          "address a concern",
+          "懸念に対応する"
+        ],
+        [
+          "at this stage",
+          "現段階では"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-18",
+    "title": "S1 EP18 — Describing the Mechanism",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 味覚受容の機構を説明",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 18,
+    "lines": [
+      [
+        "What mechanism might explain the preference for fat?",
+        "油脂嗜好はどのような機構で説明できるでしょうか？"
+      ],
+      [
+        "One possibility is that fatty acids activate receptors in the mouth.",
+        "一つの可能性は、脂肪酸が口腔内の受容体を活性化することです。"
+      ],
+      [
+        "How might the size of oil droplets matter?",
+        "油滴径はどのように関係するのでしょうか？"
+      ],
+      [
+        "It may affect how readily lipase can access the oil.",
+        "リパーゼが油にどれだけ容易に接触できるかに影響するかもしれません。"
+      ],
+      [
+        "Have you confirmed that mechanism in your own experiments?",
+        "ご自身の実験でその機構を確認しましたか？"
+      ],
+      [
+        "Not yet. It's a hypothesis we're hoping to test.",
+        "まだです。今後検証したい仮説です。"
+      ],
+      [
+        "That sounds like an interesting direction for future research.",
+        "今後の研究として興味深い方向性ですね。"
+      ],
+      [
+        "I agree. There's still a lot we need to learn.",
+        "そうですね。まだ解明すべきことがたくさんあります。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "味覚受容の機構を説明",
+      "explanation": "国際学会と共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "one possibility is that",
+          "一つの可能性は〜である"
+        ],
+        [
+          "how readily",
+          "どれだけ容易に"
+        ],
+        [
+          "a hypothesis to test",
+          "検証すべき仮説"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-19",
+    "title": "S1 EP19 — Discussing Statistical Results",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 統計結果の議論",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 19,
+    "lines": [
+      [
+        "What if the difference isn't statistically significant?",
+        "差が統計的に有意でなかったらどうしますか？"
+      ],
+      [
+        "That doesn't necessarily mean there's no effect at all.",
+        "必ずしも効果が全くないことを意味しません。"
+      ],
+      [
+        "What else would you examine before interpreting the result?",
+        "結果を解釈する前に、他に何を確認しますか？"
+      ],
+      [
+        "I'd look at the effect size and confidence interval together.",
+        "効果量と信頼区間を合わせて確認します。"
+      ],
+      [
+        "Would increasing the sample size help reduce uncertainty?",
+        "サンプルサイズを増やせば不確実性を減らせますか？"
+      ],
+      [
+        "Potentially, but we'd need to justify the sample size carefully.",
+        "可能性はありますが、サンプルサイズの根拠を慎重に検討する必要があります。"
+      ],
+      [
+        "That makes sense. Thanks for explaining your approach.",
+        "納得しました。考え方を説明してくださりありがとうございます。"
+      ],
+      [
+        "You're welcome. It's an important part of the analysis.",
+        "どういたしまして。分析の重要な部分です。"
+      ]
+    ],
+    "speakers": [
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi",
+      "David",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "統計結果の議論",
+      "explanation": "国際学会と共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "statistically significant",
+          "統計的に有意な"
+        ],
+        [
+          "effect size",
+          "効果量"
+        ],
+        [
+          "confidence interval",
+          "信頼区間"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "takeshi-s1-20",
+    "title": "S1 EP20 — Proposing a Collaboration",
+    "topic": "TAKESHI — Science Beyond Borders ｜ 共同研究の提案",
+    "kind": "ai",
+    "series": "takeshi",
+    "episode": 20,
+    "lines": [
+      [
+        "Would you be interested in working together on this project?",
+        "この研究で共同研究をすることに興味はありますか？"
+      ],
+      [
+        "Absolutely. I think our areas of expertise complement each other.",
+        "ぜひ。私たちの専門分野は互いに補完できると思います。"
+      ],
+      [
+        "What would be a good starting point for us?",
+        "何から始めるのがよいでしょうか？"
+      ],
+      [
+        "Perhaps we could design a small pilot study together.",
+        "まず小規模な予備研究を一緒に計画できるかもしれません。"
+      ],
+      [
+        "Could you send me an outline of your proposed experiment?",
+        "実験計画の概要を送っていただけますか？"
+      ],
+      [
+        "Certainly. I'll include the research question and proposed methods.",
+        "もちろんです。研究課題と予定している方法を記載します。"
+      ],
+      [
+        "Great. Then we can discuss the details online.",
+        "いいですね。その後、オンラインで詳細を話し合いましょう。"
+      ],
+      [
+        "I'm looking forward to working with you on this.",
+        "一緒に研究できることを楽しみにしています。"
+      ]
+    ],
+    "speakers": [
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi",
+      "Sarah",
+      "Takeshi"
+    ],
+    "science": {
+      "title": "共同研究の提案",
+      "explanation": "国際学会と共同研究で使う実践的な英語表現",
+      "vocabulary": [
+        [
+          "areas of expertise",
+          "専門分野"
+        ],
+        [
+          "complement each other",
+          "互いに補完する"
+        ],
+        [
+          "pilot study",
+          "予備研究"
+        ]
+      ]
+    }
+  }
+]);
